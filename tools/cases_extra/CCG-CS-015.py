@@ -1,13 +1,13 @@
 CASE = {
   "id": "CCG-CS-015", "slug": "ccg-cs-015-ageing-societies", "cat": "law",
-  "topic": "Law and Society", "region": "Global, East Asia, Gulf",
+  "topic": "Law and Society", "region": "Global, East Asia",
   "title": "Who Pays When Grandparents Outnumber Grandchildren? Ageing Societies",
   "story": "CCG Stories Batch 3 - Law and Society - T4 Ageing Societies",
   "summary": "By the mid-2030s people aged 80 and over will outnumber babies, reaching 265 million, and by the late 2070s people aged 65 and over will outnumber children under 18 (UN). Fewer workers per retiree mean higher pension and care costs. South Korea's fertility rate was 0.75 in 2024, and Saudi Arabia is gradually raising its retirement age. Younger countries have a closing window to benefit from their workforce.",
   "keywords": "ageing; demographics; pensions; retirement age; fertility; care economy; silver economy; demographic dividend",
   "ar": ("من يدفع حين يفوق عدد الأجداد عدد الأحفاد؟ المجتمعات المتقدمة في السن",
          "بحلول منتصف ثلاثينيات هذا القرن سيفوق عدد من بلغوا 80 عامًا فأكثر عدد الرضّع، ليصل إلى 265 مليونًا، وبحلول أواخر السبعينيات سيفوق عدد من تجاوزوا 65 عدد الأطفال دون 18 (الأمم المتحدة). وقلة العاملين لكل متقاعد تعني تكاليف أعلى للتقاعد والرعاية. بلغ معدل الخصوبة في كوريا الجنوبية 0.75 عام 2024، وترفع السعودية سن التقاعد تدريجيًا. والدول الشابة أمامها نافذة تضيق للاستفادة من قوتها العاملة.",
-         "عالمي، شرق آسيا، الخليج"),
+         "عالمي، شرق آسيا"),
   "ar_keywords": "الشيخوخة، التركيبة السكانية، التقاعد، سن التقاعد، الخصوبة، اقتصاد الرعاية، الاقتصاد الفضي، العائد الديموغرافي",
   "sections": [
    ("1. What happened", """<ul>

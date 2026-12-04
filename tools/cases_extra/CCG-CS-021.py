@@ -1,13 +1,13 @@
 CASE = {
   "id": "CCG-CS-021", "slug": "ccg-cs-021-right-to-be-forgotten", "cat": "law",
-  "topic": "Law and Society", "region": "Europe, Spain, Gulf",
+  "topic": "Law and Society", "region": "Europe, Spain, Global",
   "title": "Should the Internet Be Allowed to Forget You? The Right to Be Forgotten",
   "story": "CCG Stories Batch 1-2 - Law and Society - T2 Right to be Forgotten",
   "summary": "In 2010 a Spanish man searched his own name and found a 1998 newspaper notice about debts he had long since paid. He asked Google to remove the link. On 13 May 2014 the EU Court of Justice agreed that search engines can be required to remove links to information that is outdated or no longer relevant, balanced against the public's right to know. Millions of requests followed, and the right is now in EU law. The twist: his case made his name famous worldwide.",
   "keywords": "right to be forgotten; right to erasure; GDPR; Google Spain; Costeja; privacy; freedom of information; search engines; delisting",
   "ar": ("هل يحقّ للإنترنت أن ينساك؟ الحق في النسيان",
          "في عام 2010 بحث رجل إسباني عن اسمه فوجد إعلانًا صحفيًا من عام 1998 عن ديون سدّدها منذ زمن. فطلب من غوغل حذف الرابط. وفي 13 مايو 2014 قضت محكمة العدل الأوروبية بأن محركات البحث قد تُلزم بحذف الروابط إلى معلومات قديمة أو لم تعد ذات صلة، مع موازنة ذلك بحق الجمهور في المعرفة. وتلت ذلك ملايين الطلبات، وصار الحق جزءًا من قانون الاتحاد الأوروبي. والمفارقة: جعلت قضيته اسمه مشهورًا في أنحاء العالم.",
-         "أوروبا، إسبانيا، الخليج"),
+         "أوروبا، إسبانيا، عالمي"),
   "ar_keywords": "الحق في النسيان، الحق في المحو، اللائحة العامة لحماية البيانات، غوغل إسبانيا، كوستيخا، الخصوصية، حرية المعلومات، محركات البحث، حذف الروابط",
   "sections": [
    ("1. What happened", """<ul>

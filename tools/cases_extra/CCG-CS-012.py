@@ -1,13 +1,13 @@
 CASE = {
   "id": "CCG-CS-012", "slug": "ccg-cs-012-data-and-privacy", "cat": "geopolitics",
-  "topic": "Geopolitics and International Relations", "region": "Global, EU, Gulf",
+  "topic": "Geopolitics and International Relations", "region": "Global, EU, Asia",
   "title": "Should Your Data Stay at Home? Data and Privacy",
   "story": "CCG Stories Batch 3 - Geopolitics - T4 Data and Privacy",
   "summary": "Every message and payment travels through undersea cables to data centres, often in other countries. Since the EU's GDPR took effect in 2018, data protection laws have spread to 137 of 194 countries, including Saudi Arabia and the UAE. Many governments now also want data kept at home. That gives more control, but it raises costs and splits the open internet.",
   "keywords": "data protection; privacy; GDPR; data sovereignty; data localisation; cross-border data flows; PDPL",
   "ar": ("هل يجب أن تبقى بياناتك داخل وطنك؟ البيانات والخصوصية",
          "كل رسالة ودفعة إلكترونية تسافر عبر كابلات بحرية إلى مراكز بيانات، كثيرًا ما تكون في دول أخرى. ومنذ دخول اللائحة الأوروبية العامة لحماية البيانات حيّز التنفيذ عام 2018، انتشرت قوانين حماية البيانات إلى 137 دولة من أصل 194، منها السعودية والإمارات. وتريد حكومات كثيرة الآن إبقاء البيانات داخل حدودها، ما يمنحها سيطرة أكبر لكنه يرفع التكاليف ويقسّم الإنترنت المفتوح.",
-         "عالمي، الاتحاد الأوروبي، الخليج"),
+         "عالمي، الاتحاد الأوروبي، آسيا"),
   "ar_keywords": "حماية البيانات، الخصوصية، اللائحة الأوروبية GDPR، السيادة على البيانات، توطين البيانات، تدفّق البيانات عبر الحدود، نظام حماية البيانات الشخصية",
   "sections": [
    ("1. What happened", """<ul>

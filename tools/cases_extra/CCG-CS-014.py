@@ -1,13 +1,13 @@
 CASE = {
   "id": "CCG-CS-014", "slug": "ccg-cs-014-under-16-social-media", "cat": "law",
-  "topic": "Law and Society", "region": "Australia, Europe, Gulf",
+  "topic": "Law and Society", "region": "Australia, Europe, Middle East",
   "title": "Should Teenagers Wait Until 16 for Social Media? The Under-16 Ban",
   "story": "CCG Stories Batch 3 - Law and Society - T3 Under 16 Social Media",
   "summary": "On 10 December 2025 Australia became the first country to make major platforms block users under 16, with fines of up to A$49.5 million. About 4.7 million accounts were removed or restricted in the first weeks. Malaysia, Indonesia, Greece and the UAE have since set their own limits, and the European Parliament backs a minimum age of 16. Supporters cite sleep and mental health; critics cite privacy, lost safe spaces and easy workarounds.",
   "keywords": "social media; children online; age verification; mental health; online safety; Australia; UAE; minimum age",
   "ar": ("هل يجب أن ينتظر المراهقون حتى سن 16 لدخول وسائل التواصل؟ حظر ما دون 16",
          "في 10 ديسمبر 2025 أصبحت أستراليا أول دولة تُلزم المنصات الكبرى بحجب المستخدمين دون 16 عامًا، بغرامات تصل إلى 49.5 مليون دولار أسترالي، وأُزيل أو قُيّد نحو 4.7 مليون حساب في الأسابيع الأولى. ومنذ ذلك الحين وضعت ماليزيا وإندونيسيا واليونان والإمارات حدودها الخاصة، ويؤيد البرلمان الأوروبي حدًا أدنى قدره 16 عامًا. يستشهد المؤيدون بالنوم والصحة النفسية، والمنتقدون بالخصوصية وفقدان المساحات الآمنة وسهولة التحايل.",
-         "أستراليا، أوروبا، الخليج"),
+         "أستراليا، أوروبا، الشرق الأوسط"),
   "ar_keywords": "وسائل التواصل الاجتماعي، الأطفال على الإنترنت، التحقق من العمر، الصحة النفسية، السلامة الرقمية، أستراليا، الإمارات، الحد الأدنى للسن",
   "sections": [
    ("1. What happened", """<ul>

@@ -44,7 +44,7 @@ CASES = [
 </ol>
 <h2>Discussion questions</h2>
 <ul>
-<li>Could Gulf states, whose budgets depend far more on oil, adopt a 3% rule?</li>
+<li>Could oil producers whose budgets depend far more on oil adopt a 3% rule?</li>
 <li>Should a fund invest only abroad, or also at home?</li>
 <li>Who should decide which companies are unethical to own?</li>
 </ul>"""),

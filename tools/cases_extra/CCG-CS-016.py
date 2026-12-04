@@ -1,13 +1,13 @@
 CASE = {
   "id": "CCG-CS-016", "slug": "ccg-cs-016-future-generations", "cat": "philosophy",
-  "topic": "Philosophy and Ethics", "region": "Wales, UN, Gulf",
+  "topic": "Philosophy and Ethics", "region": "Wales, UN, Global",
   "title": "Who Speaks for People Not Yet Born? Future Generations",
   "story": "CCG Stories Batch 3 - Philosophy - T3 Future Generations",
   "summary": "The people most affected by today's decisions on climate, debt and technology cannot vote, because they have not been born yet. In 2015 Wales passed the Well-being of Future Generations Act, with seven well-being goals and a Future Generations Commissioner. In 2024 the UN adopted a Declaration on Future Generations, and in 2025 the International Court of Justice said states have binding climate duties. Can institutions give the future a voice?",
   "keywords": "future generations; intergenerational justice; long-termism; Wales; Future Generations Commissioner; Pact for the Future; sovereign wealth",
   "ar": ("من يتحدث باسم من لم يولدوا بعد؟ الأجيال القادمة",
          "أكثر الناس تأثرًا بقرارات اليوم في المناخ والدَّين والتقنية لا يستطيعون التصويت، لأنهم لم يولدوا بعد. في 2015 أقرّت ويلز قانون رفاه الأجيال القادمة، بسبعة أهداف للرفاه ومفوّض للأجيال القادمة. وفي 2024 اعتمدت الأمم المتحدة إعلانًا بشأن الأجيال القادمة، وفي 2025 قالت محكمة العدل الدولية إن على الدول التزامات مناخية ملزمة. فهل تستطيع المؤسسات أن تمنح المستقبل صوتًا؟",
-         "ويلز، الأمم المتحدة، الخليج"),
+         "ويلز، الأمم المتحدة، عالمي"),
   "ar_keywords": "الأجيال القادمة، العدالة بين الأجيال، التفكير بعيد المدى، ويلز، مفوّض الأجيال القادمة، ميثاق المستقبل، الثروة السيادية",
   "sections": [
    ("1. What happened", """<ul>
