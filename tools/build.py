@@ -4,7 +4,7 @@ Usage: python3 -I build.py <repo_dir>
 import html, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cases import CASES
-from meta import CATEGORIES, AR
+from meta import CATEGORIES, AR, AR_KEYWORDS
 
 REPO = sys.argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -98,7 +98,7 @@ def case_page(c):
     <dt data-en="Category" data-ar="الفئة">Category</dt><dd data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</dd>
     <dt data-en="Region" data-ar="المنطقة">Region</dt><dd data-en="{e(c['region'])}" data-ar="{e(ar_region)}">{e(c['region'])}</dd>
     <dt data-en="Published" data-ar="تاريخ النشر">Published</dt><dd data-en="4 December 2026 · v1.0" data-ar="4 ديسمبر 2026 · الإصدار 1.0">4 December 2026 · v1.0</dd>
-    <dt data-en="Keywords" data-ar="كلمات مفتاحية">Keywords</dt><dd>{e(c['keywords'].replace(';', ','))}</dd>
+    <dt data-en="Keywords" data-ar="كلمات مفتاحية">Keywords</dt><dd data-en="{e(c['keywords'].replace(';', ','))}" data-ar="{e(AR_KEYWORDS.get(c['id'], c['keywords']))}">{e(c['keywords'].replace(';', ','))}</dd>
   </dl></div></aside>
 </main>
 {FOOT}
@@ -112,7 +112,7 @@ def index_page():
     for c in ALL:
         t, s, r = AR[c["id"]]
         data["cases"].append({
-            "id": c["id"], "cat": c["cat"], "keywords": c["keywords"],
+            "id": c["id"], "cat": c["cat"], "keywords": c["keywords"] + " " + AR_KEYWORDS.get(c["id"], ""),
             "url": f"case-files/{c['cat']}/{c['slug']}.html",
             "en": {"title": c["title"], "summary": c["summary"], "region": c["region"]},
             "ar": {"title": t, "summary": s, "region": r},
