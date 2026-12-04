@@ -4,7 +4,7 @@ Usage: python3 -I build.py <repo_dir>
 import html, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cases import CASES
-from meta import CATEGORIES, AR, AR_KEYWORDS
+from meta import CATEGORIES, AR, AR_KEYWORDS, SOCIAL
 
 REPO = sys.argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,12 +21,43 @@ cs001 = {
 ALL = [cs001] + CASES
 CATNAME = {c[0]: (c[1], c[2]) for c in CATEGORIES}
 
-FOOT = """<footer class="site"><div class="wrap"><span data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span><span>ccg-global.github.io</span></div></footer>"""
+IG_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>'
+
+def ig_link(cls, label=True):
+    u = SOCIAL.get("instagram")
+    if not u:
+        return ""
+    txt = '<span data-en="Instagram" data-ar="إنستغرام">Instagram</span>' if label else ""
+    return f'<a class="{cls}" href="{u}" target="_blank" rel="noopener" aria-label="CCG on Instagram">{IG_SVG}{txt}</a>'
+
+def footer(prefix, copy_id=False):
+    cid = ' id="t-footer"' if copy_id else ""
+    return f"""<footer class="site"><div class="wrap">
+  <div class="f-brand"><img src="{prefix}assets/ccg-logo.png" alt="CCG" width="30" height="40" style="height:40px;width:auto"><div><strong data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة">Cataleya Council for Governance</strong><em data-en="Your daily dose of digital intellect" data-ar="جرعتك اليومية من الفكر الرقمي">Your daily dose of digital intellect</em></div></div>
+  <nav class="f-links"><a href="{prefix}index.html" data-en="Case Studies" data-ar="دراسات الحالة">Case Studies</a>{ig_link("f-ig")}</nav>
+  <div class="f-copy"><span{cid} data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span></div>
+</div></footer>"""
+
+def cover(c, kind_en, kind_ar, mins=None):
+    ar_title, ar_summary, _ = AR[c["id"]]
+    cat_en, cat_ar = CATNAME[c["cat"]]
+    rt = f'<span data-en="About {mins} min read" data-ar="نحو {mins} {'دقائق' if mins <= 10 else 'دقيقة'} قراءة">About {mins} min read</span> · ' if mins else ""
+    return f"""<div class="print-cover" aria-hidden="true">
+  <div class="pc-top"><img src="../../assets/ccg-logo.png" alt=""><div><strong data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة">Cataleya Council for Governance</strong><span data-en="Your daily dose of digital intellect" data-ar="جرعتك اليومية من الفكر الرقمي">Your daily dose of digital intellect</span></div></div>
+  <div class="pc-mid">
+    <span class="pc-kind" data-en="{e(kind_en)} · {e(cat_en)}" data-ar="{e(kind_ar)} · {e(cat_ar)}">{e(kind_en)} · {e(cat_en)}</span>
+    <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
+    <div class="pc-rule"></div>
+    <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
+  </div>
+  <div class="pc-foot"><span>{c['id']} · v1.0</span><span>{rt}<span data-en="4 December 2026" data-ar="4 ديسمبر 2026">4 December 2026</span></span><span>ccg-global.github.io/CCG-Case-Files</span></div>
+</div>"""
+
 
 def topbar(prefix, home):
     return f"""<header class="topbar"><div class="wrap">
   <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG" width="28" height="38" style="height:38px;width:auto;max-height:38px;flex:none"><span class="name solo"><span data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</span></span></a>
-  <button class="lang-btn" id="lang" type="button">العربية</button>
+  <div class="tb-actions">{ig_link("ig-btn", False)}<button class="lang-btn" id="lang" type="button">العربية</button></div>
 </div></header>"""
 
 PAGE_JS = """<script>
@@ -86,16 +117,17 @@ def case_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])} | CCG Case Studies">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=8">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
 </head>
-<body>
+<body class="brief">
+{cover(c, "Brief", "موجز")}
 {topbar('../../', '../../index.html')}
 <section class="hero article-hero"><div class="wrap">
   <a class="crumbs" href="../../index.html" data-href-en="../../index.html?lang=en" data-href-ar="../../index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
   <p style="margin:1.2rem 0 0"><span class="eyebrow" data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</span></p>
   <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
   <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
-  <div class="actions"><span class="btn current" data-en="Brief · you are here" data-ar="أنت هنا: الموجز">Brief · you are here</span>{long_btn(c)}</div>
+  <div class="actions"><span class="btn current" data-en="Brief · you are here" data-ar="أنت هنا: الموجز">Brief · you are here</span>{long_btn(c)} <button class="btn brief" type="button" onclick="window.print()" data-en="Download PDF" data-ar="تنزيل بصيغة PDF">Download PDF</button></div>
 </div></section>
 <main class="wrap article">
   <article class="body">
@@ -113,7 +145,7 @@ def case_page(c):
     <dt data-en="Keywords" data-ar="كلمات مفتاحية">Keywords</dt><dd data-en="{e(c['keywords'].replace(';', ','))}" data-ar="{e(AR_KEYWORDS.get(c['id'], c['keywords']))}">{e(c['keywords'].replace(';', ','))}</dd>
   </dl></div></aside>
 </main>
-{FOOT}
+{footer('../../')}
 {PAGE_JS}
 </body>
 </html>
@@ -181,9 +213,10 @@ def long_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])}: Case Study | CCG">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=8">
+<link rel="stylesheet" href="../../assets/style.css?v=9">
 </head>
 <body class="long">
+{cover(c, "Case Study", "دراسة حالة", mins)}
 {topbar('../../', '../../index.html')}
 <section class="hero article-hero"><div class="wrap">
   <a class="crumbs" href="../../index.html" data-href-en="../../index.html?lang=en" data-href-ar="../../index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
@@ -210,7 +243,7 @@ def long_page(c):
     <dt data-en="Keywords" data-ar="كلمات مفتاحية">Keywords</dt><dd data-en="{e(c['keywords'].replace(';', ','))}" data-ar="{e(AR_KEYWORDS.get(c['id'], c['keywords']))}">{e(c['keywords'].replace(';', ','))}</dd>
   </dl></div></aside>
 </main>
-{FOOT}
+{footer('../../')}
 {PAGE_JS}
 </body>
 </html>
@@ -237,7 +270,7 @@ def index_page():
 <meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -258,9 +291,9 @@ def index_page():
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty"></p>
 </main>
-<footer class="site"><div class="wrap"><span id="t-footer"></span><span>ccg-global.github.io</span></div></footer>
+{footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=8"></script>
+<script src="assets/app.js?v=9"></script>
 </body>
 </html>
 """

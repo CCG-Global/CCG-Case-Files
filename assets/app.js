@@ -35,6 +35,7 @@
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
     document.title = (l === "ar" ? "دراسات الحالة | مجلس كاتاليا للحوكمة" : "CCG Case Studies | Cataleya Council for Governance");
     ["eyebrow", "title", "tagline", "lead", "council", "site", "footer"].forEach(function (k) { var el = $("t-" + k); if (el) el.textContent = t[k]; });
+    document.querySelectorAll("[data-en]").forEach(function (el) { if (!el.id || !t[el.id.replace("t-", "")]) el.textContent = el.getAttribute("data-" + l); });
     $("q").placeholder = t.search;
     $("lang").textContent = t.toggle;
     $("empty").textContent = t.empty;
