@@ -76,7 +76,7 @@ function set(x){l=x;localStorage.setItem('ccg-lang',x);var r=document.documentEl
 document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute('data-'+x);});
 document.getElementById('lang').textContent=x==='ar'?'English':'العربية';
 document.title=x==='ar'?'مجلس كاتاليا للحوكمة':'Cataleya Council for Governance (CCG)';
-v.poster='assets/guide-'+x+'.jpg?v=3';if(v.dataset.lang!==x){v.dataset.lang=x;v.src='assets/guide-'+x+'.mp4?v=3';}
+v.poster='assets/guide-'+x+'.jpg?v=4';if(v.dataset.lang!==x){v.dataset.lang=x;v.src='assets/guide-'+x+'.mp4?v=4';}
 document.querySelectorAll('a.g-chap').forEach(function(a){var h=a.getAttribute('href');if(h.indexOf('http')!==0&&h.charAt(0)!=='#'){a.href=h.split('?')[0].split('#')[0]+'?lang='+x+(h.indexOf('#')>0?h.slice(h.indexOf('#')):'');}});
 var u=new URL(location.href);u.searchParams.set('lang',x);history.replaceState(null,'',u);}
 document.getElementById('lang').onclick=function(){set(l==='en'?'ar':'en');};
