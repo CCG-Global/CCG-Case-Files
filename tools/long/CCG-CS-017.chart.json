@@ -1,0 +1,12 @@
+{
+ "title_en": "Porto Alegre: people taking part in participatory budgeting",
+ "title_ar": "بورتو أليغري: عدد المشاركين في الموازنة التشاركية",
+ "unit_en": "(people per year; 1990 figure is \"fewer than 1,000\")",
+ "unit_ar": "(أشخاص سنويًا؛ رقم 1990 «أقل من ألف»)",
+ "source_en": "Source: World Resources Institute (2018), <a href=\"https://www.wri.org/insights/what-if-citizens-set-city-budgets-experiment-captivated-world-participatory-budgeting\">What if citizens set city budgets?</a>",
+ "source_ar": "المصدر: معهد الموارد العالمية (2018)، <a href=\"https://www.wri.org/insights/what-if-citizens-set-city-budgets-experiment-captivated-world-participatory-budgeting\">ماذا لو حدّد المواطنون ميزانيات مدنهم؟</a>",
+ "data": [["1990", 1000], ["1999", 40000]],
+ "label_en": ["1990", "1999"],
+ "label_ar": ["1990", "1999"],
+ "highlight": 1
+}
