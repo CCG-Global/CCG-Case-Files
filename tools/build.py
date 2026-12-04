@@ -332,7 +332,7 @@ def index_page():
 </main>
 {footer('../', True)}
 <script>window.CCG_DATA = {js}; window.CCG_BASE = "../";</script>
-<script src="../assets/app.js?v=17"></script>
+<script src="../assets/app.js?v=18"></script>
 </body>
 </html>
 """
