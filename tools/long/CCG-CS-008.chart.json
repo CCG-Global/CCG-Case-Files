@@ -1,0 +1,12 @@
+{
+ "title_en": "Time needed to register a property in Georgia",
+ "title_ar": "الوقت اللازم لتسجيل عقار في جورجيا",
+ "unit_en": "(days)",
+ "unit_ar": "(أيام)",
+ "source_en": "Source: World Bank, <a href=\"https://archive.doingbusiness.org/en/reports/case-studies/2007/land-administration-reforms-in-georgia\">Land administration reforms in Georgia</a> (2007) and Doing Business 2020.",
+ "source_ar": "المصدر: البنك الدولي، <a href=\"https://archive.doingbusiness.org/en/reports/case-studies/2007/land-administration-reforms-in-georgia\">إصلاحات إدارة الأراضي في جورجيا</a> (2007) وتقرير ممارسة أنشطة الأعمال 2020.",
+ "data": [["Before 2004", 39], ["After 2004 reform", 9], ["2019", 1]],
+ "label_en": ["Before 2004", "After 2004 reform", "2019"],
+ "label_ar": ["قبل 2004", "بعد إصلاح 2004", "2019"],
+ "highlight": 2
+}
