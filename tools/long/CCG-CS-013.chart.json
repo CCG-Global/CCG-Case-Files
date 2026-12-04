@@ -1,0 +1,12 @@
+{
+ "title_en": "People with at least one COVID-19 vaccine dose, September 2021",
+ "title_ar": "نسبة من تلقّوا جرعة واحدة على الأقل من لقاح كوفيد-19، سبتمبر 2021",
+ "unit_en": "(% of population)",
+ "unit_ar": "(% من السكان)",
+ "source_en": "Source: UNDP data reported by UN News (2022), <a href=\"https://news.un.org/en/story/2022/03/1114762\">UN analysis shows link between lack of vaccine equity and widening poverty gap</a>.",
+ "source_ar": "المصدر: بيانات برنامج الأمم المتحدة الإنمائي كما نشرتها أخبار الأمم المتحدة (2022)، <a href=\"https://news.un.org/en/story/2022/03/1114762\">تحليل أممي يربط غياب عدالة اللقاحات باتساع فجوة الفقر</a>.",
+ "data": [["Low-income countries", 3], ["High-income countries", 60]],
+ "label_en": ["Low-income countries", "High-income countries"],
+ "label_ar": ["الدول منخفضة الدخل", "الدول مرتفعة الدخل"],
+ "highlight": 0
+}
