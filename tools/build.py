@@ -27,7 +27,7 @@ def ig_link(cls, label=True):
     u = SOCIAL.get("instagram")
     if not u:
         return ""
-    txt = '<span data-en="Instagram" data-ar="إنستغرام">Instagram</span>' if label else ""
+    txt = '<span>@ccg.digital</span>' if label else ""
     return f'<a class="{cls}" href="{u}" target="_blank" rel="noopener" aria-label="CCG on Instagram">{IG_SVG}{txt}</a>'
 
 def footer(prefix, copy_id=False):
@@ -117,7 +117,7 @@ def case_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])} | CCG Case Studies">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=9">
+<link rel="stylesheet" href="../../assets/style.css?v=10">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -213,7 +213,7 @@ def long_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])}: Case Study | CCG">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=9">
+<link rel="stylesheet" href="../../assets/style.css?v=10">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -270,7 +270,7 @@ def index_page():
 <meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css?v=9">
+<link rel="stylesheet" href="assets/style.css?v=10">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -280,7 +280,13 @@ def index_page():
   <h1 id="t-title">Real cases. Real lessons.</h1>
   <p class="tagline" id="t-tagline">Your daily dose of digital intellect</p>
   <p class="lead" id="t-lead"></p>
+  <button class="guide-btn" id="guide-open" type="button"><span class="play"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg></span><span id="t-guide">Navigation guide</span></button>
 </div></section>
+<dialog class="guide" id="guide" aria-labelledby="guide-title">
+  <div class="guide-head"><h2 id="guide-title">Navigation guide</h2><button class="guide-close" id="guide-close" type="button" aria-label="Close">&times;</button></div>
+  <video id="guide-video" controls muted playsinline preload="none" poster="assets/guide-en.jpg"></video>
+  <ol class="guide-steps" id="guide-steps"></ol>
+</dialog>
 <main class="wrap">
   <div class="controls"><div class="panel">
     <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -293,7 +299,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=9"></script>
+<script src="assets/app.js?v=10"></script>
 </body>
 </html>
 """

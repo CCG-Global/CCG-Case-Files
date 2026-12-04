@@ -28,4 +28,4 @@ AR_KEYWORDS = {
 }
 
 # Social links. Leave empty to hide the icon.
-SOCIAL = {"instagram": ""}
+SOCIAL = {"instagram": "https://www.instagram.com/ccg.digital/"}
