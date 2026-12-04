@@ -117,7 +117,7 @@ def case_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])} | CCG Case Studies">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=10">
+<link rel="stylesheet" href="../../assets/style.css?v=11">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -177,11 +177,14 @@ def chart_svg(spec, lang):
     return "".join(out)
 
 def long_body(c, lang):
+    import re
     f = os.path.join(HERE, "long", f"{c['id']}.{lang}.html")
     body = open(f).read()
     cj = os.path.join(HERE, "long", f"{c['id']}.chart.json")
     if os.path.exists(cj):
         body = body.replace("<!--CHART-->", chart_svg(json.load(open(cj)), lang))
+    # wide comparison tables scroll sideways on phones instead of stretching the page
+    body = re.sub(r'(<table class="compare".*?</table>)', r'<div class="tscroll">\1</div>', body, flags=re.S)
     return body
 
 def words(c):
@@ -213,7 +216,7 @@ def long_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])}: Case Study | CCG">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=10">
+<link rel="stylesheet" href="../../assets/style.css?v=11">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -270,7 +273,7 @@ def index_page():
 <meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/style.css?v=11">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -299,7 +302,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=10"></script>
+<script src="assets/app.js?v=11"></script>
 </body>
 </html>
 """

@@ -103,7 +103,7 @@ footer.site { background: var(--night); color: rgba(247,243,236,.7); font-size: 
 footer.site .wrap { padding-top: 1.5rem; padding-bottom: 1.5rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 
 @media (max-width: 860px) {
-  .article { grid-template-columns: 1fr; }
+  .article { grid-template-columns: minmax(0, 1fr); }
   .aside { order: -1; }
   .aside .box { position: static; }
   .article .body { padding: 1.4rem; }
@@ -279,3 +279,10 @@ dialog.guide video { display: block; width: 100%; height: auto; background: #000
 .guide-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .7rem; padding: 1.1rem 1.3rem 1.4rem; margin: 0; list-style: none; }
 .guide-steps li { background: rgba(247,243,236,.05); border: 1px solid rgba(217,185,138,.2); border-radius: 10px; padding: .75rem .9rem; font-size: .88rem; line-height: 1.5; }
 .guide-steps li strong { display: block; color: var(--gold); margin-bottom: .2rem; }
+/* Mobile: keep wide tables and figures inside the screen */
+.article > * { min-width: 0; }
+.tscroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0; }
+.tscroll table { margin: 0; }
+@media (max-width: 700px) { .body table:not(.compare) { display: block; max-width: 100%; overflow-x: auto; } .tscroll::after { content: ''; } }
+.body svg, .body img { max-width: 100%; height: auto; }
+.body { overflow-wrap: break-word; }
