@@ -1,0 +1,13 @@
+{
+ "title_en": "Google's first four years of the right to be forgotten, May 2014 to February 2018",
+ "title_ar": "السنوات الأربع الأولى للحق في النسيان لدى غوغل، مايو 2014 إلى فبراير 2018",
+ "unit_en": "(million web addresses)",
+ "unit_ar": "(مليون رابط)",
+ "source_en": "Source: Google transparency data, reported by VentureBeat (2018), <a href=\"https://venturebeat.com/business/google-has-received-2-4-million-right-to-be-forgotten-url-delisting-requests-and-fulfilled-43\">Google has received 2.4 million right to be forgotten URL delisting requests and fulfilled 43%</a>.",
+ "source_ar": "المصدر: بيانات الشفافية من غوغل، كما نقلتها VentureBeat (2018)، <a href=\"https://venturebeat.com/business/google-has-received-2-4-million-right-to-be-forgotten-url-delisting-requests-and-fulfilled-43\">غوغل تلقّت 2.4 مليون طلب لحذف روابط ونفّذت 43%</a>.",
+ "data": [["Links people asked to remove", 2.43], ["Links removed (43%)", 1.04], ["Links kept (57%)", 1.39]],
+ "label_en": ["Links people asked to remove", "Links removed (43%)", "Links kept (57%)"],
+ "label_ar": ["روابط طُلب حذفها", "روابط حُذفت (43%)", "روابط أُبقيت (57%)"],
+ "label_width": 200,
+ "highlight": 1
+}
