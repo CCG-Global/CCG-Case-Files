@@ -328,3 +328,18 @@ html[dir="rtl"] .dlg h2 { background-position: right bottom; }
 .dlg-cta p { color: rgba(247,243,236,.85); max-width: 640px; }
 .dlg-btns { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
 .dlg-btns .btn:not(.long) { color: var(--gold); }
+/* Dialogues: protocol + hero */
+.dlg-hero h1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); max-width: 900px; }
+.dlg-hero p.lead { margin-top: 1rem; }
+.dlg-intro { color: var(--muted); max-width: 720px; margin: 0 0 1.2rem; font-size: 1.05rem; }
+.dlg-tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.dlg-tier { background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: var(--radius); padding: 1.3rem 1.4rem; }
+.dlg-tier .dlg-n { font-family: var(--body); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-2); opacity: 1; }
+html[lang="ar"] .dlg-tier .dlg-n { letter-spacing: 0; font-size: .9rem; }
+.dlg-tier h3 { margin: .3rem 0 .5rem; color: var(--night); font-size: 1.15rem; }
+.dlg-tier p { margin: 0; color: var(--muted); }
+.dlg-rules { margin: 1.2rem 0 .4rem; padding-inline-start: 1.2rem; color: var(--ink); }
+.dlg-rules li { margin-bottom: .4rem; }
+.dlg-src { font-size: .85rem; color: var(--muted); margin: 0; }
+.dlg-src a { color: var(--gold-2); }
+.dlg-tag { display: inline-block; margin-bottom: .5rem; font-size: .75rem; color: var(--gold); border: 1px solid rgba(217,185,138,.5); border-radius: 999px; padding: .1rem .6rem; }

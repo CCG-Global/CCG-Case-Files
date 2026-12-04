@@ -30,10 +30,11 @@ def ig_link(cls, label=True):
     txt = '<span>@ccg.digital</span>' if label else ""
     return f'<a class="{cls}" href="{u}" target="_blank" rel="noopener" aria-label="CCG on Instagram">{IG_SVG}{txt}</a>'
 
-def footer(prefix, copy_id=False):
+def footer(prefix, copy_id=False, tagline=True):
+    tl = '<em data-en="Your daily dose of digital intellect" data-ar="جرعتك اليومية من الفكر الرقمي">Your daily dose of digital intellect</em>' if tagline else ''
     cid = ' id="t-footer"' if copy_id else ""
     return f"""<footer class="site"><div class="wrap">
-  <div class="f-brand"><img src="{prefix}assets/ccg-logo.png" alt="CCG" width="30" height="40" style="height:40px;width:auto"><div><strong data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة">Cataleya Council for Governance</strong><em data-en="Your daily dose of digital intellect" data-ar="جرعتك اليومية من الفكر الرقمي">Your daily dose of digital intellect</em></div></div>
+  <div class="f-brand"><img src="{prefix}assets/ccg-logo.png" alt="CCG" width="30" height="40" style="height:40px;width:auto"><div><strong data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة">Cataleya Council for Governance</strong>{tl}</div></div>
   <nav class="f-links"><a href="{prefix}index.html" data-en="Case Studies" data-ar="دراسات الحالة">Case Studies</a><a href="{prefix}dialogues/index.html" data-en="Dialogues" data-ar="الحوارات">Dialogues</a>{ig_link("f-ig")}</nav>
   <div class="f-copy"><span{cid} data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span></div>
 </div></footer>"""
@@ -136,7 +137,7 @@ def case_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=15">
+<link rel="stylesheet" href="../../assets/style.css?v=16">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -240,7 +241,7 @@ def long_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=15">
+<link rel="stylesheet" href="../../assets/style.css?v=16">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -302,7 +303,7 @@ def index_page():
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="assets/style.css?v=15">
+<link rel="stylesheet" href="assets/style.css?v=16">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -330,7 +331,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=15"></script>
+<script src="assets/app.js?v=16"></script>
 </body>
 </html>
 """
