@@ -99,7 +99,7 @@ def home_page(topbar, footer, switcher, ALL):
 </div></section>
 <dialog class="guide" id="guide" aria-labelledby="guide-title">
   <div class="guide-head"><h2 id="guide-title" data-en="Navigation guide" data-ar="دليل التصفح">Navigation guide</h2><button class="guide-close" id="guide-close" type="button" aria-label="Close">&times;</button></div>
-  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=3"></video>
+  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=4"></video>
   <ol class="guide-steps g-chapters">{chap}</ol>
 </dialog>
 <main class="wrap home-main">

@@ -45,8 +45,8 @@
     $("empty").textContent = t.empty;
     var u = new URL(location.href); u.searchParams.set("lang", l); history.replaceState(null, "", u);
     $("guide-title").textContent = t.guide;
-    var v = $("guide-video"); v.poster = (window.CCG_BASE || "") + "assets/guide-" + l + ".jpg?v=3";
-    if (v.dataset.lang !== l) { v.dataset.lang = l; v.src = (window.CCG_BASE || "") + "assets/guide-" + l + ".mp4?v=3"; }
+    var v = $("guide-video"); v.poster = (window.CCG_BASE || "") + "assets/guide-" + l + ".jpg?v=4";
+    if (v.dataset.lang !== l) { v.dataset.lang = l; v.src = (window.CCG_BASE || "") + "assets/guide-" + l + ".mp4?v=4"; }
     $("guide-steps").innerHTML = t.steps.map(function (x) { return "<li><strong></strong><span></span></li>"; }).join("");
     Array.prototype.forEach.call($("guide-steps").children, function (li, i) { li.firstChild.textContent = t.steps[i][0]; li.lastChild.textContent = t.steps[i][1]; });
     renderChips(); render();
