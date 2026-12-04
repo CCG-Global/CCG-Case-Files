@@ -1,34 +1,28 @@
 # CCG Case Files
 
-Bilingual (English / Arabic) case study library of the Cataleya Council for Governance, published with GitHub Pages.
+Bilingual (English / Arabic) case study library of the Cataleya Council for Governance.
+Live site: https://ccg-global.github.io/ccg-case-files/
+
+## Features
+- Search across titles, summaries, regions and keywords (English and Arabic)
+- Category filters matching the CCG story categories
+- One-click English / Arabic switch with full right-to-left layout
+- Google Scholar citation tags on every Case File
 
 ## Structure
-
-- `index.html`: English library
-- `ar/index.html`: Arabic library (right to left)
-- `case-files/`: English Case Files
-- `ar/case-files/`: Arabic Case Files
-- `assets/style.css`: shared styles
-
-## Adding a Case File
-
-1. Copy an existing file in `case-files/` and rename it `ccg-cs-NNN-short-title.html`.
-2. Update the title, `citation_*` tags, record table and body.
-3. Add a card to `index.html` (and the Arabic version to `ar/index.html`).
-
-## Publishing
-
-Settings → Pages → Deploy from branch → `main` / root.
+- `index.html`: library page (generated)
+- `case-files/<category>/`: one page per Case File (generated)
+- `assets/`: styles and the library script
+- `tools/`: content (`cases.py`, `meta.py`) and the generator (`build.py`)
+- `stories/`: notes on the source stories
 
 ## Categories
+`governance`, `economics`, `geopolitics`, `history`, `law`, `philosophy`
 
-Case Files are filed by the same categories as the Instagram highlights:
-`governance`, `economics`, `geopolitics`, `history`, `law`, `ideas`, `thinkers`.
-Path: `case-files/<category>/ccg-cs-NNN-short-title.html` (Arabic: `ar/case-files/<category>/...`).
+## Adding a Case File
+1. Add an entry to `tools/cases.py` (next CCG-CS number) and its Arabic title, summary and region to `tools/meta.py`.
+2. Run `python3 -I tools/build.py .` from the repository root.
+3. Commit and push. GitHub Pages republishes automatically.
 
-## Story to Case File workflow
-
-1. Each Instagram story's text (and image) is saved in `stories/YYYY-MM-DD-<category>-<slug>.md`.
-2. Claude expands it into a full Case File (what happened, why, how it worked, results, lessons, sources),
-   gives it the next CCG-CS number, files it under its category, and adds it to both library pages.
-3. Facts are checked against sources before publishing.
+## Source stories
+Case Files CCG-CS-002 to 006 expand the "Case File" slide of the Canva designs "CCG Stories - <Category>".
