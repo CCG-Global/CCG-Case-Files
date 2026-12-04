@@ -50,7 +50,7 @@ def cover(c, kind_en, kind_ar, mins=None):
     <div class="pc-rule"></div>
     <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
   </div>
-  <div class="pc-foot"><span>{c['id']} · v1.0</span><span>{rt}<span data-en="4 December 2026" data-ar="4 ديسمبر 2026">4 December 2026</span></span><span>ccg-global.github.io/CCG-Case-Studies</span></div>
+  <div class="pc-foot"><span>{c['id']} · v1.0</span><span>{rt}<span data-en="4 December 2026" data-ar="4 ديسمبر 2026">4 December 2026</span></span><span>ccg-global.github.io/CCG.Digital</span></div>
 </div>"""
 
 

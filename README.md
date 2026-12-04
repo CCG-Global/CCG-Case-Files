@@ -1,7 +1,7 @@
 # CCG Case Studies
 
 Bilingual (English / Arabic) case study library of the Cataleya Council for Governance.
-Live site: https://ccg-global.github.io/CCG-Case-Studies/
+Live site: https://ccg-global.github.io/CCG.Digital/
 
 ## Features
 - Search across titles, summaries, regions and keywords (English and Arabic)
