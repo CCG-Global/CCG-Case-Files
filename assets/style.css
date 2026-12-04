@@ -173,3 +173,4 @@ html[lang="ar"] .brand .name.solo span { letter-spacing: 0; font-size: 1rem; tex
 .sections { display: flex; flex-wrap: wrap; gap: .5rem; }
 .sections a.section { text-decoration: none; }
 .sections a.section:not(.active) { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+.chart .bar.hl { fill: #1f2927; }

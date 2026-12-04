@@ -1,0 +1,63 @@
+{
+ "title_en": "Singapore government revenue by source, FY2026 estimate",
+ "title_ar": "إيرادات حكومة سنغافورة حسب المصدر، تقديرات السنة المالية 2026",
+ "unit_en": "(S$ billion; largest eight items)",
+ "unit_ar": "(مليار دولار سنغافوري؛ أكبر ثمانية بنود)",
+ "source_en": "Source: Ministry of Finance, Singapore, <a href=\"https://isomer-user-content.by.gov.sg/153/b25a4bb9-db1b-428d-ab48-4528e0ee0d37/fy2026_analysis_of_revenue_and_expenditure_2026.pdf\">FY2026 Analysis of Revenue and Expenditure</a>.",
+ "source_ar": "المصدر: وزارة المالية السنغافورية، <a href=\"https://isomer-user-content.by.gov.sg/153/b25a4bb9-db1b-428d-ab48-4528e0ee0d37/fy2026_analysis_of_revenue_and_expenditure_2026.pdf\">تحليل الإيرادات والنفقات للسنة المالية 2026</a>.",
+ "label_en": [
+  "Corporate income tax",
+  "Reserves (NIRC)",
+  "GST",
+  "Personal income tax",
+  "Vehicle quotas",
+  "Foreign worker levy",
+  "Asset taxes",
+  "Stamp duty"
+ ],
+ "label_ar": [
+  "ضريبة دخل الشركات",
+  "عوائد الاحتياطيات",
+  "ضريبة السلع والخدمات",
+  "ضريبة الدخل الشخصي",
+  "حصص المركبات",
+  "رسوم العمالة الأجنبية",
+  "ضرائب الأصول",
+  "رسوم الدمغة"
+ ],
+ "data": [
+  [
+   "CIT",
+   37.77
+  ],
+  [
+   "NIRC",
+   28.48
+  ],
+  [
+   "GST",
+   22.25
+  ],
+  [
+   "PIT",
+   21.8
+  ],
+  [
+   "VQP",
+   9.42
+  ],
+  [
+   "FWL",
+   7.46
+  ],
+  [
+   "Asset",
+   7.32
+  ],
+  [
+   "Stamp",
+   6.92
+  ]
+ ],
+ "highlight": 1
+}

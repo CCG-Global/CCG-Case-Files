@@ -121,8 +121,12 @@ def case_page(c):
 
 def chart_svg(spec, lang):
     """Horizontal bar chart from tools/long/<ID>.chart.json."""
-    rows = spec["data"]; mx = max(v for _, v in rows)
-    W, rh, lw = 640, 30, 120; H = rh * len(rows) + 50
+    rows = spec["data"]
+    if spec.get("label_" + lang):
+        rows = [(l, v) for l, (_, v) in zip(spec["label_" + lang], rows)]
+    mx = max(v for _, v in rows)
+    lw = spec.get("label_width", 120 if not spec.get("label_en") else 170)
+    W, rh = 640, 30; H = rh * len(rows) + 16; hl = spec.get("highlight")
     title = spec["title_" + lang]; unit = spec.get("unit_" + lang, "")
     rtl = False
     out = [f'<figure class="chart"><svg viewBox="0 0 {W} {H}" role="img" direction="ltr" style="direction:ltr" aria-label="{e(title)}" xmlns="http://www.w3.org/2000/svg">']
@@ -135,7 +139,7 @@ def chart_svg(spec, lang):
             out.append(f'<text x="{x0-bw-6:.1f}" y="{y+18}" text-anchor="end" class="val">{v:,}</text>')
         else:
             out.append(f'<text x="0" y="{y+18}" class="lab">{e(str(lab))}</text>')
-            out.append(f'<rect x="{lw}" y="{y+4}" width="{bw:.1f}" height="{rh-10}" rx="3" class="bar"/>')
+            out.append(f'<rect x="{lw}" y="{y+4}" width="{bw:.1f}" height="{rh-10}" rx="3" class="bar{' hl' if i == hl else ''}"/>')
             out.append(f'<text x="{lw+bw+6:.1f}" y="{y+18}" class="val">{v:,}</text>')
     out.append(f'</svg><figcaption><strong>{e(title)}</strong> {e(unit)}. {spec["source_" + lang]}</figcaption></figure>')
     return "".join(out)
