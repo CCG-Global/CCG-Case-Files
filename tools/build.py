@@ -122,7 +122,7 @@ def case_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=13">
+<link rel="stylesheet" href="../../assets/style.css?v=14">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -226,7 +226,7 @@ def long_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=13">
+<link rel="stylesheet" href="../../assets/style.css?v=14">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -288,7 +288,7 @@ def index_page():
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="assets/style.css?v=13">
+<link rel="stylesheet" href="assets/style.css?v=14">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -317,7 +317,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=13"></script>
+<script src="assets/app.js?v=14"></script>
 </body>
 </html>
 """

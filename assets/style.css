@@ -120,7 +120,8 @@ html[lang="ar"] .hero .tagline { font-style: normal; }
 .hero .tagline::after { content: "\201D"; margin-inline-start: .15rem; }
 html[lang="ar"] .hero .tagline::before { content: "\00AB"; }
 html[lang="ar"] .hero .tagline::after { content: "\00BB"; }
-.hero p.lead { max-width: 760px; text-align: justify; text-align-last: start; hyphens: auto; text-wrap: pretty; }
+.hero p.lead { max-width: 760px; text-align: left; hyphens: manual; text-wrap: pretty; }
+[dir="rtl"] .hero p.lead, html[lang="ar"] .hero p.lead { text-align: right; }
 
 /* brief + case study buttons */
 .card h3 a { color: inherit; text-decoration: none; }
