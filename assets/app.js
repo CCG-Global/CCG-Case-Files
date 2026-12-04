@@ -12,9 +12,9 @@
       count: function (n) { return n + (n === 1 ? " case study" : " case studies"); },
       empty: "No case studies match your search.", brief: "Read brief", long: "Read Case Study", soon: "Case Study coming soon", tag: "Case Study",
       council: "Cataleya Council for Governance", site: "Case Studies", toggle: "العربية",
-      footer: "© 2026 Cataleya Council for Governance (CCG). Published for education and research.",
+      footer: "© 2026 Cataleya Council for Governance (CCG). Published to inform decisions and shape policy.",
       guide: "Navigation guide",
-      steps: [["Search", "Type a title, country or keyword, in English or Arabic."], ["Categories", "Filter by Governance, Economics, Geopolitics, History, Law or Philosophy."], ["Brief", "A five-minute read: what happened, why, how it worked, results and lessons."], ["Full Case Study", "A 10-part study: key facts, timeline, actors, data and charts, criticisms, comparisons with a Gulf angle, lessons, questions and references."], ["Downloads", "Every brief and Case Study downloads as a branded PDF."], ["Cite CCG", "Using our work? Copy the citation at the end of each page."], ["Follow us", "Follow @ccg.digital on Instagram for the daily stories."]]
+      steps: [["Search", "Type a title, country or keyword, in English or Arabic."], ["Categories", "Filter by Governance, Economics, Geopolitics, History, Law or Philosophy."], ["Brief", "A five-minute read: what happened, why, how it worked, results and lessons."], ["Full Case Study", "A 10-part study: key facts, timeline, actors, data and charts, criticisms, comparisons and a perspective from those most affected, lessons, questions and references."], ["Downloads", "Every brief and Case Study downloads as a branded PDF."], ["Cite CCG", "Using our work? Copy the citation at the end of each page."], ["Follow us", "Follow @ccg.digital on Instagram for the daily stories."]]
     },
     ar: {
       eyebrow: "دراسات الحالة", title: "حالات واقعية. دروس واقعية.", tagline: "جرعتك اليومية من الفكر الرقمي",
@@ -23,9 +23,9 @@
       count: function (n) { if (n === 0) return "لا توجد دراسات حالة"; if (n === 1) return "دراسة حالة واحدة"; if (n === 2) return "دراستا حالة"; return n + (n <= 10 ? " دراسات حالة" : " دراسة حالة"); },
       empty: "لا توجد دراسات حالة تطابق بحثك.", brief: "اقرأ الموجز", long: "اقرأ دراسة الحالة", soon: "الدراسة الكاملة قريبًا", tag: "دراسة حالة",
       council: "مجلس كاتاليا للحوكمة", site: "دراسات الحالة", toggle: "English",
-      footer: "© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.",
+      footer: "© 2026 مجلس كاتاليا للحوكمة. يُنشر لتوجيه القرار وصناعة السياسات.",
       guide: "دليل التصفح",
-      steps: [["البحث", "اكتب عنوانًا أو بلدًا أو كلمة مفتاحية، بالعربية أو بالإنجليزية."], ["الفئات", "صنّف حسب الحوكمة أو الاقتصاد أو الجغرافيا السياسية أو التاريخ أو القانون أو الفلسفة."], ["الموجز", "قراءة في خمس دقائق: ماذا حدث، ولماذا، وكيف جرى، وما النتائج والدروس."], ["دراسة الحالة الكاملة", "دراسة من عشرة أجزاء: حقائق رئيسية، وتسلسل زمني، وأطراف، وبيانات ورسوم، وانتقادات، ومقارنات ببعد خليجي، ودروس، وأسئلة، ومراجع."], ["التنزيل", "يمكن تنزيل كل موجز وكل دراسة حالة بصيغة PDF بهوية المجلس."], ["الاستشهاد بالمجلس", "تستخدم أعمالنا؟ انسخ صيغة الاستشهاد في نهاية كل صفحة."], ["تابعنا", "تابع ‎@ccg.digital على إنستغرام لقصصنا اليومية."]]
+      steps: [["البحث", "اكتب عنوانًا أو بلدًا أو كلمة مفتاحية، بالعربية أو بالإنجليزية."], ["الفئات", "صنّف حسب الحوكمة أو الاقتصاد أو الجغرافيا السياسية أو التاريخ أو القانون أو الفلسفة."], ["الموجز", "قراءة في خمس دقائق: ماذا حدث، ولماذا، وكيف جرى، وما النتائج والدروس."], ["دراسة الحالة الكاملة", "دراسة من عشرة أجزاء: حقائق رئيسية، وتسلسل زمني، وأطراف، وبيانات ورسوم، وانتقادات، ومقارنات ومنظور الأكثر تأثرًا، ودروس، وأسئلة، ومراجع."], ["التنزيل", "يمكن تنزيل كل موجز وكل دراسة حالة بصيغة PDF بهوية المجلس."], ["الاستشهاد بالمجلس", "تستخدم أعمالنا؟ انسخ صيغة الاستشهاد في نهاية كل صفحة."], ["تابعنا", "تابع ‎@ccg.digital على إنستغرام لقصصنا اليومية."]]
     }
   };
 
@@ -45,8 +45,8 @@
     $("empty").textContent = t.empty;
     var u = new URL(location.href); u.searchParams.set("lang", l); history.replaceState(null, "", u);
     $("guide-title").textContent = t.guide;
-    var v = $("guide-video"); v.poster = "assets/guide-" + l + ".jpg?v=3";
-    if (v.dataset.lang !== l) { v.dataset.lang = l; v.src = "assets/guide-" + l + ".mp4?v=3"; }
+    var v = $("guide-video"); v.poster = (window.CCG_BASE || "") + "assets/guide-" + l + ".jpg?v=3";
+    if (v.dataset.lang !== l) { v.dataset.lang = l; v.src = (window.CCG_BASE || "") + "assets/guide-" + l + ".mp4?v=3"; }
     $("guide-steps").innerHTML = t.steps.map(function (x) { return "<li><strong></strong><span></span></li>"; }).join("");
     Array.prototype.forEach.call($("guide-steps").children, function (li, i) { li.firstChild.textContent = t.steps[i][0]; li.lastChild.textContent = t.steps[i][1]; });
     renderChips(); render();

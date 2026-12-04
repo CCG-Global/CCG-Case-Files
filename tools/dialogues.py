@@ -37,7 +37,7 @@ STEPS = [
  ("The case", "الحالة", "Each session is grounded in a CCG Case Study, circulated to participants in advance.", "ترتكز كل جلسة على دراسة حالة من المجلس، تُرسل إلى المشاركين مسبقًا."),
  ("The question", "السؤال", "A single policy question defines the agenda.", "مسألة واحدة من مسائل السياسات العامة تحدّد جدول الأعمال."),
  ("The evidence", "الدليل", "Opening remarks set out the facts, the data and the competing positions.", "مداخلات افتتاحية تعرض الحقائق والبيانات والمواقف المتباينة."),
- ("The deliberation", "المداولة", "Participants test each argument under the tier of the CCG Protocol announced for the session.", "يختبر المشاركون كل حجة وفق مستوى بروتوكول CCG المعلن للجلسة."),
+ ("The deliberation", "المداولة", "Participants test each argument under the tier of the CCG Protocol announced for the session.", "يختبر المشاركون كل حجة وفق مستوى بروتوكول مجلس كاتاليا للحوكمة المعلن للجلسة."),
  ("The Readout", "الموجز الرسمي", "CCG publishes an official Readout of the ideas and conclusions, in Arabic and English.", "يصدر المجلس موجزًا رسميًا بالأفكار والخلاصات، بالعربية والإنجليزية."),
 ]
 PRINCIPLES = [
@@ -67,24 +67,24 @@ def dialogues_page(topbar, footer, switcher, page_js):
 <link rel="apple-touch-icon" href="{p}assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="{p}manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
-<link rel="stylesheet" href="{p}assets/style.css?v=16">
+<link rel="stylesheet" href="{p}assets/style.css?v=17">
 </head>
 <body class="dialogues">
 {topbar(p, p + 'index.html')}
 <section class="hero dlg-hero"><div class="wrap">
   {switcher(p, 'dialogues')}
-  {t("h1", "Dialogue on Governance, Public Policy and Leadership", "حوار في الحوكمة والسياسات العامة والقيادة")}
-  {t("p", "CCG Dialogues convene leaders, policymakers, practitioners and scholars to examine the decisions that shape institutions and societies. Every session is grounded in a CCG Case Study and conducted under the CCG Protocol.", "تجمع حوارات CCG القادة وصنّاع السياسات والممارسين والباحثين لدراسة القرارات التي تشكّل المؤسسات والمجتمعات. ترتكز كل جلسة على دراسة حالة من المجلس، وتُعقد وفق بروتوكول CCG.", "lead")}
+  {t("h1", "Where Policy Is Tested.", "حيث تُختبر السياسات.")}
+  {t("p", "CCG Dialogues convene leaders, policymakers, practitioners and scholars to examine the decisions that shape institutions and societies. Every session is grounded in a CCG Case Study and conducted under the CCG Protocol.", "تجمع حوارات مجلس كاتاليا للحوكمة القادة وصنّاع السياسات والممارسين والباحثين لدراسة القرارات التي تشكّل المؤسسات والمجتمعات. ترتكز كل جلسة على دراسة حالة من المجلس، وتُعقد وفق بروتوكول مجلس كاتاليا للحوكمة.", "lead")}
   <span class="dlg-soon">{t("span", "Inaugural season · By invitation", "الموسم الافتتاحي · بالدعوة")}</span>
 </div></section>
 <main class="wrap dlg">
-  <section>
-    {t("h2", "The CCG Protocol", "بروتوكول CCG")}
+  <section id="protocol">
+    {t("h2", "The CCG Protocol", "بروتوكول مجلس كاتاليا للحوكمة")}
     {t("p", "The Council’s charter for candid and accountable dialogue. Every session is held under one of three tiers, announced in advance.", "ميثاق المجلس لحوار صريح ومسؤول. تُعقد كل جلسة وفق أحد ثلاثة مستويات يُعلن عنه مسبقًا.", "dlg-intro")}
     <div class="dlg-tiers">{tiers}</div>
     <ul class="dlg-rules">
-      <li>{t("strong", "The CCG Readout.", "الموجز الرسمي لـCCG.")} {t("span", "After Tier I and Tier II sessions, CCG publishes an official Readout of the ideas and conclusions. Tier II Readouts attribute nothing to any participant.", "بعد جلسات المستويين الأول والثاني، يصدر المجلس موجزًا رسميًا بالأفكار والخلاصات. ولا تنسب موجزات المستوى الثاني أيّ قول إلى أيّ مشارك.")}</li>
-      <li>{t("strong", "Acceptance.", "القبول.")} {t("span", "Participants accept the CCG Protocol on registration.", "يقبل المشاركون بروتوكول CCG عند التسجيل.")}</li>
+      <li>{t("strong", "The CCG Readout.", "الموجز الرسمي لمجلس كاتاليا للحوكمة.")} {t("span", "After Tier I and Tier II sessions, CCG publishes an official Readout of the ideas and conclusions. Tier II Readouts attribute nothing to any participant.", "بعد جلسات المستويين الأول والثاني، يصدر المجلس موجزًا رسميًا بالأفكار والخلاصات. ولا تنسب موجزات المستوى الثاني أيّ قول إلى أيّ مشارك.")}</li>
+      <li>{t("strong", "Acceptance.", "القبول.")} {t("span", "Participants accept the CCG Protocol on registration.", "يقبل المشاركون بروتوكول مجلس كاتاليا للحوكمة عند التسجيل.")}</li>
     </ul>
     <p class="dlg-src"><span data-en="On the Chatham House Rule, see" data-ar="حول قاعدة تشاتام هاوس، انظر">On the Chatham House Rule, see</span> <a href="{CHR}" target="_blank" rel="noopener">chathamhouse.org</a></p>
   </section>

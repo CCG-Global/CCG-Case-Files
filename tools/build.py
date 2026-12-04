@@ -35,13 +35,14 @@ def footer(prefix, copy_id=False, tagline=True):
     cid = ' id="t-footer"' if copy_id else ""
     return f"""<footer class="site"><div class="wrap">
   <div class="f-brand"><img src="{prefix}assets/ccg-logo.png" alt="CCG" width="30" height="40" style="height:40px;width:auto"><div><strong data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة">Cataleya Council for Governance</strong>{tl}</div></div>
-  <nav class="f-links"><a href="{prefix}index.html" data-en="Case Studies" data-ar="دراسات الحالة">Case Studies</a><a href="{prefix}dialogues/index.html" data-en="Dialogues" data-ar="الحوارات">Dialogues</a>{ig_link("f-ig")}</nav>
-  <div class="f-copy"><span{cid} data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span></div>
+  <nav class="f-links"><a href="{prefix}index.html" data-en="Home" data-ar="الرئيسية">Home</a><a href="{prefix}case-studies/index.html" data-en="Case Studies" data-ar="دراسات الحالة">Case Studies</a><a href="{prefix}dialogues/index.html" data-en="Dialogues" data-ar="الحوارات">Dialogues</a>{ig_link("f-ig")}</nav>
+  <div class="f-copy"><span{cid} data-en="© 2026 Cataleya Council for Governance (CCG). Published to inform decisions and shape policy." data-ar="© 2026 مجلس كاتاليا للحوكمة. يُنشر لتوجيه القرار وصناعة السياسات.">© 2026 Cataleya Council for Governance (CCG). Published to inform decisions and shape policy.</span></div>
 </div></footer>"""
 
 CARET = '<svg class="caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
-SECTIONS = [("cases", "index.html", "CCG Case Studies", "دراسات الحالة"),
-            ("dialogues", "dialogues/index.html", "CCG Dialogues", "حوارات CCG")]
+SECTIONS = [("home", "index.html", "CCG Home", "الرئيسية"),
+            ("cases", "case-studies/index.html", "CCG Case Studies", "دراسات الحالة"),
+            ("dialogues", "dialogues/index.html", "CCG Dialogues", "حوارات مجلس كاتاليا للحوكمة")]
 
 def switcher(prefix, current):
     cur = [x for x in SECTIONS if x[0] == current][0]
@@ -137,13 +138,13 @@ def case_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=16">
+<link rel="stylesheet" href="../../assets/style.css?v=17">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
 {topbar('../../', '../../index.html')}
 <section class="hero article-hero"><div class="wrap">
-  <a class="crumbs" href="../../index.html" data-href-en="../../index.html?lang=en" data-href-ar="../../index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
+  <a class="crumbs" href="../../case-studies/index.html" data-href-en="../../case-studies/index.html?lang=en" data-href-ar="../../case-studies/index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
   <p style="margin:1.2rem 0 0"><span class="eyebrow" data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</span></p>
   <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
   <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
@@ -241,13 +242,13 @@ def long_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=16">
+<link rel="stylesheet" href="../../assets/style.css?v=17">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
 {topbar('../../', '../../index.html')}
 <section class="hero article-hero"><div class="wrap">
-  <a class="crumbs" href="../../index.html" data-href-en="../../index.html?lang=en" data-href-ar="../../index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
+  <a class="crumbs" href="../../case-studies/index.html" data-href-en="../../case-studies/index.html?lang=en" data-href-ar="../../case-studies/index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
   <p style="margin:1.2rem 0 0"><span class="eyebrow" data-en="{e(cat_en)} · Full Case Study" data-ar="{e(cat_ar)} · دراسة حالة كاملة">{e(cat_en)} · Full Case Study</span></p>
   <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
   <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
@@ -283,7 +284,7 @@ def index_page():
         t, s, r = AR[c["id"]]
         data["cases"].append({
             "id": c["id"], "cat": c["cat"], "keywords": c["keywords"] + " " + AR_KEYWORDS.get(c["id"], ""),
-            "url": f"case-files/{c['cat']}/{c['slug']}.html", "longUrl": long_url(c),
+            "url": f"../case-files/{c['cat']}/{c['slug']}.html", "longUrl": ("../" + long_url(c)) if long_url(c) else None,
             "en": {"title": c["title"], "summary": c["summary"], "region": c["region"]},
             "ar": {"title": t, "summary": s, "region": r},
         })
@@ -298,17 +299,17 @@ def index_page():
 <meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="assets/style.css?v=16">
+<link rel="stylesheet" href="../assets/style.css?v=17">
 </head>
 <body>
-{topbar('', 'index.html')}
+{topbar('../', '../index.html')}
 <section class="hero"><div class="wrap">
-  {switcher('', 'cases')}
+  {switcher('../', 'cases')}
   <h1 id="t-title">Real cases. Real lessons.</h1>
   <p class="tagline" id="t-tagline">Your daily dose of digital intellect</p>
   <p class="lead" id="t-lead"></p>
@@ -316,7 +317,7 @@ def index_page():
 </div></section>
 <dialog class="guide" id="guide" aria-labelledby="guide-title">
   <div class="guide-head"><h2 id="guide-title">Navigation guide</h2><button class="guide-close" id="guide-close" type="button" aria-label="Close">&times;</button></div>
-  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=3"></video>
+  <video id="guide-video" controls playsinline preload="none" poster="../assets/guide-en.jpg?v=3"></video>
   <ol class="guide-steps" id="guide-steps"></ol>
 </dialog>
 <main class="wrap">
@@ -329,9 +330,9 @@ def index_page():
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty"></p>
 </main>
-{footer('', True)}
-<script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=16"></script>
+{footer('../', True)}
+<script>window.CCG_DATA = {js}; window.CCG_BASE = "../";</script>
+<script src="../assets/app.js?v=17"></script>
 </body>
 </html>
 """
@@ -343,7 +344,10 @@ for c in ALL:
     if long_url(c):
         d2 = os.path.join(REPO, "case-studies", c["cat"]); os.makedirs(d2, exist_ok=True)
         open(os.path.join(d2, c["slug"] + ".html"), "w").write(long_page(c))
-open(os.path.join(REPO, "index.html"), "w").write(index_page())
+os.makedirs(os.path.join(REPO, "case-studies"), exist_ok=True)
+open(os.path.join(REPO, "case-studies", "index.html"), "w").write(index_page())
+from home import home_page
+open(os.path.join(REPO, "index.html"), "w").write(home_page(topbar, footer, switcher, ALL))
 from dialogues import dialogues_page
 os.makedirs(os.path.join(REPO, "dialogues"), exist_ok=True)
 open(os.path.join(REPO, "dialogues", "index.html"), "w").write(dialogues_page(topbar, footer, switcher, PAGE_JS))
