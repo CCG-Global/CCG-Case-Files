@@ -1,0 +1,12 @@
+{
+ "title_en": "China's share of the rare earth supply chain, by stage, 2024",
+ "title_ar": "حصة الصين من سلسلة إمداد العناصر الأرضية النادرة حسب المرحلة، 2024",
+ "unit_en": "(% of world total)",
+ "unit_ar": "(% من الإجمالي العالمي)",
+ "source_en": "Source: IEA (2025), <a href=\"https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality\">With new export controls on critical minerals, supply concentration risks become reality</a>.",
+ "source_ar": "المصدر: وكالة الطاقة الدولية (2025)، <a href=\"https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality\">مع قيود التصدير الجديدة، تتحقق مخاطر تركّز الإمداد</a>.",
+ "data": [["Mining", 60], ["Separation and refining", 91], ["Sintered magnets", 94]],
+ "label_en": ["Mining", "Separation and refining", "Sintered magnets"],
+ "label_ar": ["التعدين", "الفصل والتكرير", "المغانط الملبّدة"],
+ "highlight": 1
+}
