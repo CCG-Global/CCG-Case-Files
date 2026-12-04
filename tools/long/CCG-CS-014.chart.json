@@ -1,0 +1,28 @@
+{
+ "title_en": "Australia: under-16 accounts removed or restricted vs. children aged 8 to 15",
+ "title_ar": "أستراليا: الحسابات المزالة أو المقيّدة لمن هم دون 16 مقارنة بعدد الأطفال من 8 إلى 15 عامًا",
+ "unit_en": "(millions)",
+ "unit_ar": "(بالملايين)",
+ "source_en": "Sources: eSafety Commissioner (2026), <a href=\"https://esafety.gov.au/newsroom/media-releases/platforms-restrict-access-to-47-million-under-16-accounts-across-australia\">Platforms restrict access to 4.7 million under-16 accounts</a>; PBS NewsHour (2026). Many children held more than one account.",
+ "source_ar": "المصادر: مفوضية السلامة الإلكترونية الأسترالية (2026)، <a href=\"https://esafety.gov.au/newsroom/media-releases/platforms-restrict-access-to-47-million-under-16-accounts-across-australia\">المنصات تقيّد الوصول إلى 4.7 مليون حساب لمن هم دون 16</a>؛ بي بي إس (2026). كان لدى كثير من الأطفال أكثر من حساب.",
+ "data": [
+  [
+   "Accounts removed or restricted",
+   4.7
+  ],
+  [
+   "Children aged 8 to 15",
+   2.5
+  ]
+ ],
+ "label_en": [
+  "Accounts removed or restricted",
+  "Children aged 8 to 15"
+ ],
+ "label_ar": [
+  "الحسابات المزالة أو المقيّدة",
+  "الأطفال من 8 إلى 15 عامًا"
+ ],
+ "highlight": 0,
+ "label_width": 230
+}

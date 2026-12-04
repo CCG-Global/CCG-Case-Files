@@ -5,8 +5,36 @@
  "unit_ar": "(مليون يورو)",
  "source_en": "Sources: DLA Piper (2026), <a href=\"https://www.dlapiper.com/en/insights/publications/2026/01/dla-piper-gdpr-fines-and-data-breach-survey-january-2026\">GDPR fines and data breach survey</a>; Irish Data Protection Commission (2025); CMS, <a href=\"https://cms.law/en/deu/publication/gdpr-enforcement-tracker-report-2025/numbers-and-figures\">GDPR Enforcement Tracker</a>.",
  "source_ar": "المصادر: دي إل إيه بايبر (2026)، <a href=\"https://www.dlapiper.com/en/insights/publications/2026/01/dla-piper-gdpr-fines-and-data-breach-survey-january-2026\">مسح غرامات اللائحة الأوروبية واختراقات البيانات</a>؛ هيئة حماية البيانات الأيرلندية (2025)؛ سي إم إس، <a href=\"https://cms.law/en/deu/publication/gdpr-enforcement-tracker-report-2025/numbers-and-figures\">متتبّع إنفاذ اللائحة</a>.",
- "data": [["Meta, 2023 (data to the US)", 1200], ["Amazon, 2021", 746], ["TikTok, 2025 (data to China)", 530], ["Instagram, 2022 (children's data)", 405]],
- "label_en": ["Meta, 2023 (data to the US)", "Amazon, 2021", "TikTok, 2025 (data to China)", "Instagram, 2022 (children's data)"],
- "label_ar": ["ميتا، 2023 (نقل بيانات إلى أمريكا)", "أمازون، 2021", "تيك توك، 2025 (نقل بيانات إلى الصين)", "إنستغرام، 2022 (بيانات الأطفال)"],
- "highlight": 0
+ "data": [
+  [
+   "Meta, 2023 (data to the US)",
+   1200
+  ],
+  [
+   "Amazon, 2021",
+   746
+  ],
+  [
+   "TikTok, 2025 (data to China)",
+   530
+  ],
+  [
+   "Instagram, 2022 (children's data)",
+   405
+  ]
+ ],
+ "label_en": [
+  "Meta, 2023 (data to the US)",
+  "Amazon, 2021",
+  "TikTok, 2025 (data to China)",
+  "Instagram, 2022 (children's data)"
+ ],
+ "label_ar": [
+  "ميتا، 2023 (نقل بيانات إلى أمريكا)",
+  "أمازون، 2021",
+  "تيك توك، 2025 (نقل بيانات إلى الصين)",
+  "إنستغرام، 2022 (بيانات الأطفال)"
+ ],
+ "highlight": 0,
+ "label_width": 250
 }
