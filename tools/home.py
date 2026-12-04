@@ -99,7 +99,7 @@ def home_page(topbar, footer, switcher, ALL):
 </div></section>
 <dialog class="guide" id="guide" aria-labelledby="guide-title">
   <div class="guide-head"><h2 id="guide-title" data-en="Navigation guide" data-ar="دليل التصفح">Navigation guide</h2><button class="guide-close" id="guide-close" type="button" aria-label="Close">&times;</button></div>
-  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=4"></video>
+  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-home-en.jpg?v=1"></video>
   <ol class="guide-steps g-chapters">{chap}</ol>
 </dialog>
 <main class="wrap home-main">
@@ -138,12 +138,12 @@ function set(x){{l=x;localStorage.setItem('ccg-lang',x);var r=document.documentE
 document.querySelectorAll('[data-en]').forEach(function(el){{el.textContent=el.getAttribute('data-'+x);}});
 document.getElementById('lang').textContent=x==='ar'?'English':'العربية';
 document.title=x==='ar'?'مجلس كاتاليا للحوكمة':'Cataleya Council for Governance (CCG)';
-v.poster='assets/guide-'+x+'.jpg?v=4';if(v.dataset.lang!==x){{v.dataset.lang=x;v.src='assets/guide-'+x+'.mp4?v=4';}}
+v.poster='assets/guide-home-'+x+'.jpg?v=1';if(v.dataset.lang!==x){{v.dataset.lang=x;v.src='assets/guide-home-'+x+'.mp4?v=1';}}
 document.querySelectorAll('a.g-chap').forEach(function(a){{var h=a.getAttribute('href');if(h.indexOf('http')!==0&&h.charAt(0)!=='#'){{a.href=h.split('?')[0].split('#')[0]+'?lang='+x+(h.indexOf('#')>0?h.slice(h.indexOf('#')):'');}}}});
 var u=new URL(location.href);u.searchParams.set('lang',x);history.replaceState(null,'',u);}}
 document.getElementById('lang').onclick=function(){{set(l==='en'?'ar':'en');}};
-/* chapter times (seconds) per language, filled when the guide video is re-recorded */
-var CH={{en:[],ar:[]}};
+/* chapter start times in the guide video (seconds) */
+var CH={{en:[7.8,17.2,30,40.7,51.7,62.5,70.4,78.5],ar:[8.4,18,33.2,45.1,56.4,66.8,75.7,84.2]}};
 document.querySelectorAll('a.g-chap').forEach(function(a){{a.addEventListener('click',function(e){{var i=+a.dataset.i,t=(CH[l]||[])[i];
 if(typeof t==='number'){{e.preventDefault();v.currentTime=t;v.play();return;}}
 var h=a.getAttribute('href');if(h.charAt(0)==='#'){{e.preventDefault();v.pause();g.close();var el=document.querySelector(h);if(el)el.scrollIntoView({{behavior:'smooth'}});}}}});}});
