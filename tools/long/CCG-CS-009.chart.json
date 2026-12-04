@@ -1,0 +1,12 @@
+{
+ "title_en": "CBAM certificate price per quarter, 2026",
+ "title_ar": "سعر شهادة آلية تعديل حدود الكربون لكل ربع، 2026",
+ "unit_en": "(€ per tonne of CO2)",
+ "unit_ar": "(يورو لكل طن من ثاني أكسيد الكربون)",
+ "source_en": "Source: European Commission, <a href=\"https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en\">Price of CBAM certificates</a>. Q4 2026 due in January 2027.",
+ "source_ar": "المصدر: المفوضية الأوروبية، <a href=\"https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en\">سعر شهادات آلية تعديل حدود الكربون</a>. سعر الربع الرابع يُنشر في يناير 2027.",
+ "data": [["Q1 2026", 75.36], ["Q2 2026", 75.28], ["Q3 2026", 82.32]],
+ "label_en": ["Q1 2026", "Q2 2026", "Q3 2026"],
+ "label_ar": ["الربع الأول 2026", "الربع الثاني 2026", "الربع الثالث 2026"],
+ "highlight": 0
+}
