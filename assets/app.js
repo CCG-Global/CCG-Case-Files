@@ -6,7 +6,7 @@
 
   var T = {
     en: {
-      eyebrow: "CCG Case Files", title: "Real cases. Real lessons.",
+      eyebrow: "CCG Case Files", title: "Real cases. Real lessons.", tagline: "Your daily dose of digital intellect",
       lead: "Each Case File unpacks one real institution, reform or decision: what happened, why, how it worked, what resulted, and the lesson for governance today.",
       search: "Search case files by title, country or keyword", all: "All",
       count: function (n) { return n + (n === 1 ? " case file" : " case files"); },
@@ -15,7 +15,7 @@
       footer: "© 2026 Cataleya Council for Governance (CCG). Published for education and research."
     },
     ar: {
-      eyebrow: "ملفات الحالة", title: "حالات حقيقية. دروس حقيقية.",
+      eyebrow: "ملفات الحالة", title: "حالات حقيقية. دروس حقيقية.", tagline: "جرعتك اليومية من الفكر الرقمي",
       lead: "يتناول كل ملف حالة مؤسسة أو إصلاحًا أو قرارًا حقيقيًا: ماذا حدث، ولماذا، وكيف عمل، وما النتائج، وما الدرس للحوكمة اليوم.",
       search: "ابحث في ملفات الحالة بالعنوان أو البلد أو الكلمة المفتاحية", all: "الكل",
       count: function (n) { return n + " ملف حالة"; },
@@ -34,7 +34,7 @@
     document.documentElement.lang = l;
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
     document.title = (l === "ar" ? "ملفات الحالة | مجلس كاتاليا للحوكمة" : "CCG Case Files | Cataleya Council for Governance");
-    ["eyebrow", "title", "lead", "council", "site", "footer"].forEach(function (k) { var el = $("t-" + k); if (el) el.textContent = t[k]; });
+    ["eyebrow", "title", "tagline", "lead", "council", "site", "footer"].forEach(function (k) { var el = $("t-" + k); if (el) el.textContent = t[k]; });
     $("q").placeholder = t.search;
     $("lang").textContent = t.toggle;
     $("empty").textContent = t.empty;

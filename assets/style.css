@@ -113,3 +113,12 @@ footer.site .wrap { padding-top: 1.5rem; padding-bottom: 1.5rem; display: flex; 
 .card .foot .go { white-space: nowrap; }
 .card .foot .id { margin-inline-end: .6rem; }
 .card p { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+/* Logo + hero text */
+.brand .logo { height: 46px; width: auto; display: block; }
+.hero .tagline { font-style: italic; color: var(--gold); font-size: 1.25rem; margin: 0 0 1.1rem; letter-spacing: .01em; }
+html[lang="ar"] .hero .tagline { font-style: normal; }
+.hero .tagline::before { content: "\201C"; margin-inline-end: .15rem; }
+.hero .tagline::after { content: "\201D"; margin-inline-start: .15rem; }
+html[lang="ar"] .hero .tagline::before { content: "\00AB"; }
+html[lang="ar"] .hero .tagline::after { content: "\00BB"; }
+.hero p.lead { max-width: 760px; text-align: justify; text-align-last: start; hyphens: auto; text-wrap: pretty; }

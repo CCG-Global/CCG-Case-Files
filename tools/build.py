@@ -25,7 +25,7 @@ FOOT = """<footer class="site"><div class="wrap"><span data-en="© 2026 Cataleya
 
 def topbar(prefix, home):
     return f"""<header class="topbar"><div class="wrap">
-  <a class="brand" href="{home}"><span class="mark">CCG</span><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Files" data-ar="ملفات الحالة" id="t-site">Case Files</strong></span></a>
+  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG"><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Files" data-ar="ملفات الحالة" id="t-site">Case Files</strong></span></a>
   <button class="lang-btn" id="lang" type="button">العربية</button>
 </div></header>"""
 
@@ -135,7 +135,8 @@ def index_page():
 <section class="hero"><div class="wrap">
   <span class="eyebrow" id="t-eyebrow">CCG Case Files</span>
   <h1 id="t-title">Real cases. Real lessons.</h1>
-  <p id="t-lead"></p>
+  <p class="tagline" id="t-tagline">Your daily dose of digital intellect</p>
+  <p class="lead" id="t-lead"></p>
 </div></section>
 <main class="wrap">
   <div class="controls"><div class="panel">
