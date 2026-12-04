@@ -166,3 +166,10 @@ button.btn { font: inherit; font-weight: 700; font-size: .85rem; cursor: pointer
 .article table.compare { font-size: .88rem; min-width: 640px; }
 .article table.compare th { width: 14%; }
 .article table.compare tr:first-child td { background: var(--night); color: var(--gold); }
+/* header: council name only */
+.brand .name.solo span { color: var(--gold); font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; }
+html[lang="ar"] .brand .name.solo span { letter-spacing: 0; font-size: 1rem; text-transform: none; font-weight: 700; }
+/* section switch pills */
+.sections { display: flex; flex-wrap: wrap; gap: .5rem; }
+.sections a.section { text-decoration: none; }
+.sections a.section:not(.active) { background: transparent; color: var(--gold); border: 1px solid var(--gold); }

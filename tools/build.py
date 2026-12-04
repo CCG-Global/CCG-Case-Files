@@ -21,11 +21,11 @@ cs001 = {
 ALL = [cs001] + CASES
 CATNAME = {c[0]: (c[1], c[2]) for c in CATEGORIES}
 
-FOOT = """<footer class="site"><div class="wrap"><span data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض التعليم والبحث.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span><span>ccg-global.github.io</span></div></footer>"""
+FOOT = """<footer class="site"><div class="wrap"><span data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span><span>ccg-global.github.io</span></div></footer>"""
 
 def topbar(prefix, home):
     return f"""<header class="topbar"><div class="wrap">
-  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG" width="28" height="38" style="height:38px;width:auto;max-height:38px;flex:none"><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Studies" data-ar="دراسات الحالة" id="t-site">Case Studies</strong></span></a>
+  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG" width="28" height="38" style="height:38px;width:auto;max-height:38px;flex:none"><span class="name solo"><span data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</span></span></a>
   <button class="lang-btn" id="lang" type="button">العربية</button>
 </div></header>"""
 
@@ -65,7 +65,7 @@ def long_btn(c):
     if long_url(c):
         h = f"../../case-studies/{c['cat']}/{c['slug']}.html"
         return f' <a class="btn long" href="{h}" data-href-en="{h}?lang=en" data-href-ar="{h}?lang=ar" data-en="Read Case Study" data-ar="اقرأ دراسة الحالة">Read Case Study</a>'
-    return ' <span class="btn long soon" aria-disabled="true" data-en="Case Study coming soon" data-ar="دراسة الحالة قريبًا">Case Study coming soon</span>'
+    return ' <span class="btn long soon" aria-disabled="true" data-en="Case Study coming soon" data-ar="الدراسة الكاملة قريبًا">Case Study coming soon</span>'
 
 def case_page(c):
     ar_title, ar_summary, ar_region = AR[c["id"]]
@@ -86,7 +86,7 @@ def case_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])} | CCG Case Studies">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=6">
+<link rel="stylesheet" href="../../assets/style.css?v=8">
 </head>
 <body>
 {topbar('../../', '../../index.html')}
@@ -95,7 +95,7 @@ def case_page(c):
   <p style="margin:1.2rem 0 0"><span class="eyebrow" data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</span></p>
   <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
   <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
-  <div class="actions"><span class="btn current" data-en="Brief · you are here" data-ar="الموجز · أنت هنا">Brief · you are here</span>{long_btn(c)}</div>
+  <div class="actions"><span class="btn current" data-en="Brief · you are here" data-ar="أنت هنا: الموجز">Brief · you are here</span>{long_btn(c)}</div>
 </div></section>
 <main class="wrap article">
   <article class="body">
@@ -106,7 +106,7 @@ def case_page(c):
     </div>
   </article>
   <aside class="aside"><div class="box"><dl>
-    <dt data-en="Publication ID" data-ar="رقم الإصدار">Publication ID</dt><dd>{c['id']}</dd>
+    <dt data-en="Publication ID" data-ar="الرقم المرجعي">Publication ID</dt><dd>{c['id']}</dd>
     <dt data-en="Category" data-ar="الفئة">Category</dt><dd data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</dd>
     <dt data-en="Region" data-ar="المنطقة">Region</dt><dd data-en="{e(c['region'])}" data-ar="{e(ar_region)}">{e(c['region'])}</dd>
     <dt data-en="Published" data-ar="تاريخ النشر">Published</dt><dd data-en="4 December 2026 · v1.0" data-ar="4 ديسمبر 2026 · الإصدار 1.0">4 December 2026 · v1.0</dd>
@@ -177,7 +177,7 @@ def long_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])}: Case Study | CCG">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=6">
+<link rel="stylesheet" href="../../assets/style.css?v=8">
 </head>
 <body class="long">
 {topbar('../../', '../../index.html')}
@@ -186,7 +186,7 @@ def long_page(c):
   <p style="margin:1.2rem 0 0"><span class="eyebrow" data-en="{e(cat_en)} · Full Case Study" data-ar="{e(cat_ar)} · دراسة حالة كاملة">{e(cat_en)} · Full Case Study</span></p>
   <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
   <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
-  <div class="actions"><a class="btn brief" href="{brief}" data-href-en="{brief}?lang=en" data-href-ar="{brief}?lang=ar" data-en="Read brief" data-ar="اقرأ الموجز">Read brief</a> <span class="btn current" data-en="Case Study · you are here" data-ar="دراسة الحالة · أنت هنا">Case Study · you are here</span> <button class="btn brief" type="button" onclick="window.print()" data-en="Download PDF" data-ar="تنزيل PDF">Download PDF</button></div>
+  <div class="actions"><a class="btn brief" href="{brief}" data-href-en="{brief}?lang=en" data-href-ar="{brief}?lang=ar" data-en="Read brief" data-ar="اقرأ الموجز">Read brief</a> <span class="btn current" data-en="Case Study · you are here" data-ar="أنت هنا: دراسة الحالة">Case Study · you are here</span> <button class="btn brief" type="button" onclick="window.print()" data-en="Download PDF" data-ar="تنزيل بصيغة PDF">Download PDF</button></div>
 </div></section>
 <main class="wrap article">
   <article class="body">
@@ -197,9 +197,9 @@ def long_page(c):
     </div>
   </article>
   <aside class="aside"><div class="box"><dl>
-    <dt data-en="Publication ID" data-ar="رقم الإصدار">Publication ID</dt><dd>{c['id']}</dd>
-    <dt data-en="Format" data-ar="النوع">Format</dt><dd data-en="Full Case Study" data-ar="دراسة حالة كاملة">Full Case Study</dd>
-    <dt data-en="Reading time" data-ar="مدة القراءة">Reading time</dt><dd data-en="About {mins} minutes" data-ar="نحو {mins} دقيقة">About {mins} minutes</dd>
+    <dt data-en="Publication ID" data-ar="الرقم المرجعي">Publication ID</dt><dd>{c['id']}</dd>
+    <dt data-en="Format" data-ar="نوع المنشور">Format</dt><dd data-en="Full Case Study" data-ar="دراسة حالة كاملة">Full Case Study</dd>
+    <dt data-en="Reading time" data-ar="مدة القراءة">Reading time</dt><dd data-en="About {mins} minutes" data-ar="نحو {mins} {'دقائق' if mins <= 10 else 'دقيقة'}">About {mins} minutes</dd>
     <dt data-en="Category" data-ar="الفئة">Category</dt><dd data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</dd>
     <dt data-en="Region" data-ar="المنطقة">Region</dt><dd data-en="{e(c['region'])}" data-ar="{e(ar_region)}">{e(c['region'])}</dd>
     <dt data-en="Published" data-ar="تاريخ النشر">Published</dt><dd data-en="4 December 2026 · v1.0" data-ar="4 ديسمبر 2026 · الإصدار 1.0">4 December 2026 · v1.0</dd>
@@ -233,12 +233,13 @@ def index_page():
 <meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 {topbar('', 'index.html')}
 <section class="hero"><div class="wrap">
-  <span class="eyebrow" id="t-eyebrow">CCG Case Studies</span>
+  <!-- Section switch: add more pills here later (Dialogues, News, ...) -->
+  <nav class="sections" aria-label="Sections"><a class="eyebrow section active" href="index.html" id="t-eyebrow" aria-current="page">CCG Case Studies</a></nav>
   <h1 id="t-title">Real cases. Real lessons.</h1>
   <p class="tagline" id="t-tagline">Your daily dose of digital intellect</p>
   <p class="lead" id="t-lead"></p>
@@ -255,7 +256,7 @@ def index_page():
 </main>
 <footer class="site"><div class="wrap"><span id="t-footer"></span><span>ccg-global.github.io</span></div></footer>
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>
 """
