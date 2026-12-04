@@ -8,31 +8,31 @@ def t(tag, en, ar, cls="", extra=""):
     return f'<{tag}{c}{extra} data-en="{e(en)}" data-ar="{e(ar)}">{e(en)}</{tag}>'
 
 FORMATS = [
- ("01", "Council Roundtable", "طاولة المجلس المستديرة",
-  "A closed-door session of 8 to 12 decision makers and experts under the Chatham House Rule: what is said may be used, but not attributed.",
-  "جلسة مغلقة تضم من 8 إلى 12 من صانعي القرار والخبراء وفق قاعدة تشاتام هاوس: يجوز استخدام ما يُقال دون نسبته إلى قائله."),
- ("02", "Fireside Conversation", "حديث المدفأة",
-  "One guest in a long-form conversation with a CCG moderator about a decision they made or studied. Recorded and published.",
-  "ضيف واحد في حوار مطوّل مع محاور من المجلس حول قرار اتخذه أو درسه. يُسجَّل ويُنشر."),
- ("03", "Majlis Debate", "مناظرة المجلس",
-  "Two sides argue a motion drawn from a Case Study. The audience votes before and after, so we can see who changed their mind.",
-  "فريقان يتناظران حول مقترح مستمد من دراسة حالة. يصوّت الحضور قبل المناظرة وبعدها لنرى من غيّر رأيه."),
- ("04", "Next Generation Dialogue", "حوار الجيل القادم",
-  "Students and young professionals work through a real case in teams, then present their answer to a panel.",
-  "يعمل الطلاب والمهنيون الشباب في فرق على حالة حقيقية، ثم يعرضون إجابتهم أمام لجنة."),
+ ("01", "The Council Roundtable", "طاولة المجلس المستديرة",
+  "Decision makers and experts, in confidence. Held under the Chatham House Rule, so that candour comes first.",
+  "صنّاع قرار وخبراء، في سرية تامة. تُعقد وفق قاعدة تشاتام هاوس، لتكون الصراحة أولًا."),
+ ("02", "The Fireside Conversation", "حديث المدفأة",
+  "One distinguished guest. One decision that mattered. An unhurried conversation, recorded for the record.",
+  "ضيف مرموق واحد. قرار واحد صنع الفارق. حوار متأنٍّ يُسجَّل للتاريخ."),
+ ("03", "The Grand Debate", "المناظرة الكبرى",
+  "One motion. Two sides. A vote before and after. Arguments are tested in the open, and the strongest prevails.",
+  "مقترح واحد. فريقان. تصويت قبل المناظرة وبعدها. تُختبر الحجج علنًا، والأقوى يسود."),
+ ("04", "The Next Generation Dialogue", "حوار الجيل القادم",
+  "Tomorrow's leaders take on a real case and defend their answer before a panel.",
+  "قادة الغد يتصدّون لحالة حقيقية، ويدافعون عن إجاباتهم أمام لجنة."),
 ]
 STEPS = [
- ("Start from a case", "ننطلق من حالة", "Every dialogue begins with a CCG Case Study that all participants read in advance.", "يبدأ كل حوار بدراسة حالة من المجلس يقرأها جميع المشاركين مسبقًا."),
- ("Ask the hook question", "نطرح السؤال المحوري", "One clear question frames the session, such as: could this work in the Gulf?", "سؤال واحد واضح يؤطّر الجلسة، مثل: هل ينجح هذا في الخليج؟"),
- ("Hear the evidence", "نستمع إلى الأدلة", "Short opening remarks set out the facts, the data and the competing views.", "مداخلات افتتاحية قصيرة تعرض الحقائق والبيانات ووجهات النظر المختلفة."),
- ("Debate openly", "نتحاور بصراحة", "Participants test the arguments, disagree respectfully and look for what would work.", "يختبر المشاركون الحجج، ويختلفون باحترام، ويبحثون عمّا ينجح فعلًا."),
- ("Publish the takeaways", "ننشر الخلاصات", "Key insights are published in English and Arabic on this portal and on @ccg.digital.", "تُنشر أبرز الخلاصات بالعربية والإنجليزية على هذه البوابة وعلى ‎@ccg.digital."),
+ ("The case", "الحالة", "Every dialogue rests on a CCG Case Study, read in full beforehand.", "يرتكز كل حوار على دراسة حالة من المجلس تُقرأ كاملة مسبقًا."),
+ ("The question", "السؤال", "One decisive question frames the session.", "سؤال حاسم واحد يؤطّر الجلسة."),
+ ("The evidence", "الدليل", "Facts and data first. Opinion follows.", "الحقائق والبيانات أولًا، ثم يأتي الرأي."),
+ ("The debate", "النقاش", "Every argument is tested, without fear or favour.", "تُختبر كل حجة، بلا محاباة ولا تردّد."),
+ ("The record", "الخلاصة", "Conclusions are published in Arabic and English, for those who decide.", "تُنشر الخلاصات بالعربية والإنجليزية، لمن يصنعون القرار."),
 ]
 PRINCIPLES = [
- ("Evidence first", "الدليل أولًا", "Arguments start from facts and sources, not slogans.", "تنطلق الحجج من الحقائق والمصادر، لا من الشعارات."),
- ("Respectful disagreement", "اختلاف يحترم الآخر", "Ideas are challenged; people are not.", "نناقش الأفكار، لا الأشخاص."),
- ("The Gulf angle", "البعد الخليجي", "Every dialogue asks what the lesson means for our region.", "يسأل كل حوار ماذا يعني الدرس لمنطقتنا."),
- ("Two languages", "لغتان", "Dialogues and their outputs are in Arabic and English.", "الحوارات ومخرجاتها بالعربية والإنجليزية."),
+ ("Evidence over rhetoric", "الدليل قبل البلاغة", "No argument stands without proof.", "لا تقوم حجة بلا برهان."),
+ ("Candour with respect", "صراحة مع احترام", "Ideas are challenged. People are honoured.", "نتحدّى الأفكار، ونُكرم أصحابها."),
+ ("The Gulf in focus", "الخليج في الصدارة", "Every lesson is measured against our region's future.", "يُقاس كل درس بمستقبل منطقتنا."),
+ ("Two languages, one standard", "لغتان ومعيار واحد", "Arabic and English, with equal rigour.", "العربية والإنجليزية، بالدقة ذاتها."),
 ]
 
 def dialogues_page(topbar, footer, switcher, page_js):
@@ -47,9 +47,9 @@ def dialogues_page(topbar, footer, switcher, page_js):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CCG Dialogues | Cataleya Council for Governance</title>
-<meta name="description" content="CCG Dialogues: roundtables, conversations and debates on governance, built on real Case Studies, by the Cataleya Council for Governance.">
+<meta name="description" content="CCG Dialogues convene leaders, policymakers and scholars around the decisions that shape nations. By the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Dialogues">
-<meta property="og:description" content="Real cases. Open dialogue. Roundtables, conversations and debates on governance.">
+<meta property="og:description" content="Where great decisions are debated.">
 <link rel="icon" type="image/png" sizes="32x32" href="{p}assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="{p}assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="{p}manifest.webmanifest">
@@ -60,19 +60,19 @@ def dialogues_page(topbar, footer, switcher, page_js):
 {topbar(p, p + 'index.html')}
 <section class="hero"><div class="wrap">
   {switcher(p, 'dialogues')}
-  {t("h1", "Real cases. Open dialogue.", "حالات واقعية. حوار مفتوح.")}
+  {t("h1", "Where great decisions are debated.", "حيث تُناقَش القرارات الكبرى.")}
   {t("p", "Your daily dose of digital intellect", "جرعتك اليومية من الفكر الرقمي", "tagline")}
-  {t("p", "CCG Dialogues bring decision makers, scholars, practitioners and young leaders to one table to debate the questions behind our Case Studies, and to ask what the lessons mean for the Gulf.", "تجمع حوارات CCG صانعي القرار والباحثين والممارسين والقادة الشباب حول طاولة واحدة لمناقشة الأسئلة التي تطرحها دراسات الحالة، ولنسأل ماذا تعني دروسها للخليج.", "lead")}
-  <span class="dlg-soon">{t("span", "First programme coming soon", "البرنامج الأول قريبًا")}</span>
+  {t("p", "CCG Dialogues convene leaders, policymakers and scholars around the decisions that shape nations. Each dialogue begins with evidence and ends with insight for the Gulf.", "تجمع حوارات CCG القادة وصنّاع السياسات والعلماء حول القرارات التي تصنع الأمم. يبدأ كل حوار بالدليل، وينتهي برؤية للخليج.", "lead")}
+  <span class="dlg-soon">{t("span", "Inaugural season · By invitation", "الموسم الافتتاحي · بالدعوة")}</span>
 </div></section>
 <main class="wrap dlg">
-  <section>{t("h2", "Formats", "الصيغ")}<div class="dlg-grid">{fmts}</div></section>
-  <section>{t("h2", "How a dialogue works", "كيف يجري الحوار")}<ol class="dlg-steps">{steps}</ol></section>
-  <section>{t("h2", "Our principles", "مبادئنا")}<div class="dlg-prs">{prin}</div></section>
+  <section>{t("h2", "The Formats", "صيغ الحوار")}<div class="dlg-grid">{fmts}</div></section>
+  <section>{t("h2", "The Method", "المنهج")}<ol class="dlg-steps">{steps}</ol></section>
+  <section>{t("h2", "Our Standards", "معاييرنا")}<div class="dlg-prs">{prin}</div></section>
   <section class="dlg-cta">
-    {t("h2", "Be part of the first dialogue", "كن جزءًا من الحوار الأول")}
-    {t("p", "Dates, themes and invitations for the first CCG Dialogues programme will be announced on Instagram. Follow us to be the first to know.", "سيُعلن عن مواعيد برنامج حوارات CCG الأول وموضوعاته ودعواته عبر إنستغرام. تابعنا لتكون أول من يعلم.")}
-    <div class="dlg-btns"><a class="btn long" href="{ig}" target="_blank" rel="noopener" data-en="Follow @ccg.digital" data-ar="تابع ‎@ccg.digital">Follow @ccg.digital</a>{t("a", "Browse the Case Studies", "تصفّح دراسات الحالة", "btn", f' href="{p}index.html"')}</div>
+    {t("h2", "The Inaugural Season", "الموسم الافتتاحي")}
+    {t("p", "Participation is by invitation. Dates, themes and invitations will be announced through the Council’s official channels.", "المشاركة بالدعوة. تُعلَن المواعيد والموضوعات والدعوات عبر القنوات الرسمية للمجلس.")}
+    <div class="dlg-btns"><a class="btn long" href="{ig}" target="_blank" rel="noopener" data-en="Follow @ccg.digital" data-ar="تابع ‎@ccg.digital">Follow @ccg.digital</a>{t("a", "Explore the Case Studies", "استكشف دراسات الحالة", "btn", f' href="{p}index.html"')}</div>
   </section>
 </main>
 {footer(p)}
