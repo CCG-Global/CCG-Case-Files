@@ -1,0 +1,12 @@
+{
+ "title_en": "Value added by Indonesia's nickel industries, before and after the ore export ban",
+ "title_ar": "القيمة المضافة لصناعات النيكل في إندونيسيا قبل حظر تصدير الخام وبعده",
+ "unit_en": "(US$ billion)",
+ "unit_ar": "(مليار دولار أمريكي)",
+ "source_en": "Source: Lee Kuan Yew School of Public Policy, <a href=\"https://lkyspp.nus.edu.sg/gia/article/the-nickel-gamble--indonesia-s-quest-for-rapid-industrial-development\">The nickel gamble</a>, citing Indonesian government data.",
+ "source_ar": "المصدر: كلية لي كوان يو للسياسات العامة، <a href=\"https://lkyspp.nus.edu.sg/gia/article/the-nickel-gamble--indonesia-s-quest-for-rapid-industrial-development\">مقامرة النيكل</a>، استنادًا إلى بيانات حكومية إندونيسية.",
+ "data": [["2020", 1.4], ["2023", 34.8]],
+ "label_en": ["2020", "2023"],
+ "label_ar": ["2020", "2023"],
+ "highlight": 1
+}
