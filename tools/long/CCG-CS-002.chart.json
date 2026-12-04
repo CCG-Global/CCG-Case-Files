@@ -1,0 +1,13 @@
+{
+  "title_en": "Market value of the Government Pension Fund Global, end of year",
+  "title_ar": "القيمة السوقية لصندوق التقاعد الحكومي العالمي في نهاية كل عام",
+  "unit_en": "(NOK billion; 2026 = 30 September)",
+  "unit_ar": "(مليار كرونة نرويجية؛ 2026 = 30 سبتمبر)",
+  "source_en": "Source: Norges Bank Investment Management, <a href=\"https://www.nbim.no/en/about-us/about-the-fund/the-history/\">The history</a> and <a href=\"https://www.nbim.no/en/the-fund/market-value/\">Market value</a>.",
+  "source_ar": "المصدر: إدارة استثمارات بنك النرويج المركزي، <a href=\"https://www.nbim.no/en/about-us/about-the-fund/the-history/\">التاريخ</a> و<a href=\"https://www.nbim.no/en/the-fund/market-value/\">القيمة السوقية</a>.",
+  "data": [
+    ["1999", 222], ["2003", 845], ["2007", 2019], ["2008", 2275], ["2012", 3816],
+    ["2016", 7510], ["2017", 8488], ["2020", 10914], ["2022", 12429], ["2023", 15765],
+    ["2024", 19742], ["2025", 21268], ["2026", 22014]
+  ]
+}
