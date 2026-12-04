@@ -6,6 +6,10 @@ const lang = process.argv[2] || 'en';
 const out = process.argv[3] || '/tmp/tour';
 const BASE = 'file:///home/user/ccg-case-files/';
 const AR = lang === 'ar';
+// Optional narration timing: JSON array of 14 durations in ms (intro, 12 steps, outro)
+const VO = process.argv[4] ? JSON.parse(fs.readFileSync(process.argv[4], 'utf8')) : null;
+const H = (i, d, extra = 0) => VO ? Math.max(d, VO[i] + 450 - extra) : d;
+const marks = [];
 
 const T = {
   en: {
@@ -94,16 +98,17 @@ const INIT = `
   const ctx = await b.newContext({ viewport: { width: 1280, height: 720 }, recordVideo: { dir: out, size: { width: 1280, height: 720 } } });
   await ctx.addInitScript({ content: INIT });
   const p = await ctx.newPage();
+  const t0 = Date.now(); const mark = () => marks.push(Date.now() - t0);
   const w = ms => p.waitForTimeout(ms);
   const ev = (fn, ...a) => p.evaluate(fn, ...a);
   const TOTAL = 12; let n = 0;
-  const step = async (sel, text, hold) => { n++; await ev(([s, t, l, f]) => { __tour.prog(f); __tour.show(s, t, l); }, [sel, text, AR ? `${T.step} ${n} من ${TOTAL}` : `${T.step} ${n} / ${TOTAL}`, n / TOTAL]); await w(hold); };
+  const step = async (sel, text, hold) => { n++; mark(); hold = H(n, hold, n === 1 ? 2900 : n === 2 ? 2100 : 0); await ev(([s, t, l, f]) => { __tour.prog(f); __tour.show(s, t, l); }, [sel, text, AR ? `${T.step} ${n} من ${TOTAL}` : `${T.step} ${n} / ${TOTAL}`, n / TOTAL]); await w(hold); };
   const scrollTo = async (sel, frac, ms = 900) => { await ev(([s, f, m]) => __tour.scrollTo(__tour.yOf(s, f), m), [sel, frac, ms]); };
 
   await p.goto(BASE + 'index.html?lang=' + lang);
   await p.evaluate(() => document.fonts.ready);
   await ev(([t, s]) => __tour.card(t, s, 'assets/ccg-logo.png'), [T.introT, T.introS]);
-  await w(2800); await ev(() => __tour.uncard()); await w(900);
+  mark(); await w(H(0, 2800, 900)); await ev(() => __tour.uncard()); await w(900);
 
   await scrollTo('.panel', 0.25); await w(500);
   await step('.search', T.search, 1500);
@@ -137,9 +142,10 @@ const INIT = `
   await step('#lang', T.lang, 3000);
   await ev(() => { __tour.hide(); __tour.prog(1); });
   await ev(([t, s]) => __tour.card(t, s, '../../assets/ccg-logo.png'), [T.outroT, T.outroS]);
-  await w(3000);
+  mark(); await w(H(13, 3000) + 600);
   const vid = await p.video().path();
   await ctx.close(); await b.close();
   fs.renameSync(vid, path.join(out, `guide-${lang}.webm`));
+  fs.writeFileSync(path.join(out, `marks-${lang}.json`), JSON.stringify(marks));
   console.log('done', path.join(out, `guide-${lang}.webm`));
 })();
