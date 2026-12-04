@@ -6,21 +6,21 @@
 
   var T = {
     en: {
-      eyebrow: "CCG Case Files", title: "Real cases. Real lessons.", tagline: "Your daily dose of digital intellect",
-      lead: "Each Case File unpacks one real institution, reform or decision: what happened, why, how it worked, what resulted, and the lesson for governance today.",
-      search: "Search case files by title, country or keyword", all: "All",
-      count: function (n) { return n + (n === 1 ? " case file" : " case files"); },
-      empty: "No case files match your search.", read: "Read case file", tag: "Case File",
-      council: "Cataleya Council for Governance", site: "Case Files", toggle: "العربية",
+      eyebrow: "CCG Case Studies", title: "Real cases. Real lessons.", tagline: "Your daily dose of digital intellect",
+      lead: "Each Case Study unpacks one real institution, reform or decision:\nwhat happened, why, how it worked, what resulted, and the lesson for governance today.",
+      search: "Search case studies by title, country or keyword", all: "All",
+      count: function (n) { return n + (n === 1 ? " case study" : " case studies"); },
+      empty: "No case studies match your search.", brief: "Read brief", long: "Read Case Study", soon: "Case Study coming soon", tag: "Case Study",
+      council: "Cataleya Council for Governance", site: "Case Studies", toggle: "العربية",
       footer: "© 2026 Cataleya Council for Governance (CCG). Published for education and research."
     },
     ar: {
-      eyebrow: "ملفات الحالة", title: "حالات حقيقية. دروس حقيقية.", tagline: "جرعتك اليومية من الفكر الرقمي",
-      lead: "يتناول كل ملف حالة مؤسسة أو إصلاحًا أو قرارًا حقيقيًا: ماذا حدث، ولماذا، وكيف عمل، وما النتائج، وما الدرس للحوكمة اليوم.",
-      search: "ابحث في ملفات الحالة بالعنوان أو البلد أو الكلمة المفتاحية", all: "الكل",
-      count: function (n) { return n + " ملف حالة"; },
-      empty: "لا توجد ملفات تطابق بحثك.", read: "اقرأ الملف", tag: "ملف حالة",
-      council: "مجلس كاتاليا للحوكمة", site: "ملفات الحالة", toggle: "English",
+      eyebrow: "دراسات الحالة", title: "حالات حقيقية. دروس حقيقية.", tagline: "جرعتك اليومية من الفكر الرقمي",
+      lead: "تتناول كل دراسة حالة مؤسسة أو إصلاحًا أو قرارًا حقيقيًا:\nماذا حدث، ولماذا، وكيف عمل، وما النتائج، وما الدرس للحوكمة اليوم.",
+      search: "ابحث في دراسات الحالة بالعنوان أو البلد أو الكلمة المفتاحية", all: "الكل",
+      count: function (n) { return n + " دراسة حالة"; },
+      empty: "لا توجد دراسات تطابق بحثك.", brief: "اقرأ الموجز", long: "اقرأ دراسة الحالة", soon: "دراسة الحالة قريبًا", tag: "دراسة حالة",
+      council: "مجلس كاتاليا للحوكمة", site: "دراسات الحالة", toggle: "English",
       footer: "© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض التعليم والبحث."
     }
   };
@@ -33,7 +33,7 @@
     var t = T[l];
     document.documentElement.lang = l;
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
-    document.title = (l === "ar" ? "ملفات الحالة | مجلس كاتاليا للحوكمة" : "CCG Case Files | Cataleya Council for Governance");
+    document.title = (l === "ar" ? "دراسات الحالة | مجلس كاتاليا للحوكمة" : "CCG Case Studies | Cataleya Council for Governance");
     ["eyebrow", "title", "tagline", "lead", "council", "site", "footer"].forEach(function (k) { var el = $("t-" + k); if (el) el.textContent = t[k]; });
     $("q").placeholder = t.search;
     $("lang").textContent = t.toggle;
@@ -73,17 +73,21 @@
     var list = data.cases.filter(matches);
     list.forEach(function (c) {
       var L = c[lang];
-      var href = (lang === "ar" && c.arUrl) ? c.arUrl : c.url + (lang === "ar" ? "?lang=ar" : "");
-      var a = document.createElement("a");
-      a.className = "card"; a.href = href;
-      a.innerHTML = '<span class="cat"></span><span class="tag"></span><h3></h3><p></p>' +
-        '<div class="foot"><span class="id"></span><span class="go"></span></div>';
+      var q = lang === "ar" ? "?lang=ar" : "";
+      var a = document.createElement("div");
+      a.className = "card";
+      a.innerHTML = '<span class="cat"></span><span class="tag"></span><h3><a class="title"></a></h3><p></p>' +
+        '<div class="actions"><a class="btn brief"></a></div><div class="foot"><span class="id"></span></div>';
       a.querySelector(".cat").textContent = catName(c.cat);
       a.querySelector(".tag").textContent = t.tag;
-      a.querySelector("h3").textContent = L.title;
+      var ttl = a.querySelector("h3 a"); ttl.textContent = L.title; ttl.href = c.url + q;
       a.querySelector("p").textContent = L.summary;
       a.querySelector(".id").textContent = c.id + " · " + L.region;
-      a.querySelector(".go").textContent = t.read + (lang === "ar" ? " ←" : " →");
+      var b1 = a.querySelector(".brief"); b1.href = c.url + q; b1.textContent = t.brief;
+      var b2;
+      if (c.longUrl) { b2 = document.createElement("a"); b2.href = c.longUrl + q; b2.className = "btn long"; b2.textContent = t.long; }
+      else { b2 = document.createElement("span"); b2.className = "btn long soon"; b2.textContent = t.soon; b2.setAttribute("aria-disabled", "true"); }
+      a.querySelector(".actions").appendChild(b2);
       grid.appendChild(a);
     });
     $("count").textContent = t.count(list.length);

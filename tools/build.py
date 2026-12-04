@@ -1,4 +1,4 @@
-"""Build the CCG Case Files site from scripts/cases.py and scripts/meta.py.
+"""Build the CCG Case Studies site from scripts/cases.py and scripts/meta.py.
 Usage: python3 -I build.py <repo_dir>
 """
 import html, json, os, sys
@@ -25,7 +25,7 @@ FOOT = """<footer class="site"><div class="wrap"><span data-en="© 2026 Cataleya
 
 def topbar(prefix, home):
     return f"""<header class="topbar"><div class="wrap">
-  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG" width="28" height="38" style="height:38px;width:auto;max-height:38px;flex:none"><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Files" data-ar="ملفات الحالة" id="t-site">Case Files</strong></span></a>
+  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG" width="28" height="38" style="height:38px;width:auto;max-height:38px;flex:none"><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Studies" data-ar="دراسات الحالة" id="t-site">Case Studies</strong></span></a>
   <button class="lang-btn" id="lang" type="button">العربية</button>
 </div></header>"""
 
@@ -52,9 +52,20 @@ def body_html(c):
 def ar_block(c, ar_title):
     f = os.path.join(HERE, "ar", c["id"] + ".html")
     if not os.path.exists(f):
-        return '    <div class="notice" id="ar-notice" style="display:none" lang="ar" dir="rtl">النسخة العربية الكاملة من هذا الملف قيد الإعداد. النص أدناه بالإنجليزية.</div>'
+        return '    <div class="notice" id="ar-notice" style="display:none" lang="ar" dir="rtl">النسخة العربية الكاملة من هذه الدراسة قيد الإعداد. النص أدناه بالإنجليزية.</div>'
     return ('    <div lang="ar" dir="rtl" id="ar-body" style="display:none">\n' + open(f).read() +
-            f'\n    <div class="cite"><strong>طريقة الاستشهاد:</strong> مجلس كاتاليا للحوكمة (2026). <em>{e(ar_title)}</em>. ملفات الحالة، {c["id"]}، الإصدار 1.0.</div>\n    </div>')
+            f'\n    <div class="cite"><strong>طريقة الاستشهاد:</strong> مجلس كاتاليا للحوكمة (2026). <em>{e(ar_title)}</em>. دراسات الحالة، {c["id"]}، الإصدار 1.0 (موجز).</div>\n    </div>')
+
+def long_url(c):
+    if os.path.exists(os.path.join(REPO, "tools", "long", c["id"] + ".en.html")):
+        return f"case-studies/{c['cat']}/{c['slug']}.html"
+    return None
+
+def long_btn(c):
+    if long_url(c):
+        h = f"../../case-studies/{c['cat']}/{c['slug']}.html"
+        return f' <a class="btn long" href="{h}" data-href-en="{h}?lang=en" data-href-ar="{h}?lang=ar" data-en="Read Case Study" data-ar="اقرأ دراسة الحالة">Read Case Study</a>'
+    return ' <span class="btn long soon" aria-disabled="true" data-en="Case Study coming soon" data-ar="دراسة الحالة قريبًا">Case Study coming soon</span>'
 
 def case_page(c):
     ar_title, ar_summary, ar_region = AR[c["id"]]
@@ -64,7 +75,7 @@ def case_page(c):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(c['title'])} ({c['id']}) | CCG Case Files</title>
+<title>{e(c['title'])} ({c['id']}) | CCG Case Studies</title>
 <meta name="description" content="{e(c['summary'])}">
 <meta name="citation_title" content="{e(c['title'])}">
 <meta name="citation_author" content="Cataleya Council for Governance">
@@ -73,24 +84,25 @@ def case_page(c):
 <meta name="citation_technical_report_number" content="{c['id']}">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="{e(c['keywords'])}">
-<meta property="og:title" content="{e(c['title'])} | CCG Case Files">
+<meta property="og:title" content="{e(c['title'])} | CCG Case Studies">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=4">
+<link rel="stylesheet" href="../../assets/style.css?v=5">
 </head>
 <body>
 {topbar('../../', '../../index.html')}
 <section class="hero article-hero"><div class="wrap">
-  <a class="crumbs" href="../../index.html" data-href-en="../../index.html?lang=en" data-href-ar="../../index.html?lang=ar" data-en="← All case files" data-ar="→ كل ملفات الحالة">← All case files</a>
+  <a class="crumbs" href="../../index.html" data-href-en="../../index.html?lang=en" data-href-ar="../../index.html?lang=ar" data-en="← All case studies" data-ar="→ كل دراسات الحالة">← All case studies</a>
   <p style="margin:1.2rem 0 0"><span class="eyebrow" data-en="{e(cat_en)}" data-ar="{e(cat_ar)}">{e(cat_en)}</span></p>
   <h1 data-en="{e(c['title'])}" data-ar="{e(ar_title)}">{e(c['title'])}</h1>
   <p data-en="{e(c['summary'])}" data-ar="{e(ar_summary)}">{e(c['summary'])}</p>
+  <div class="actions"><span class="btn current" data-en="Brief · you are here" data-ar="الموجز · أنت هنا">Brief · you are here</span>{long_btn(c)}</div>
 </div></section>
 <main class="wrap article">
   <article class="body">
 {ar_block(c, ar_title)}
     <div lang="en" dir="ltr" id="en-body">
 {body_html(c)}
-    <div class="cite"><strong>How to cite:</strong> Cataleya Council for Governance (2026). <em>{e(c['title'])}</em>. CCG Case Files, {c['id']}, version 1.0.</div>
+    <div class="cite"><strong>How to cite:</strong> Cataleya Council for Governance (2026). <em>{e(c['title'])}</em>. CCG Case Studies, {c['id']}, version 1.0 (brief).</div>
     </div>
   </article>
   <aside class="aside"><div class="box"><dl>
@@ -113,7 +125,7 @@ def index_page():
         t, s, r = AR[c["id"]]
         data["cases"].append({
             "id": c["id"], "cat": c["cat"], "keywords": c["keywords"] + " " + AR_KEYWORDS.get(c["id"], ""),
-            "url": f"case-files/{c['cat']}/{c['slug']}.html",
+            "url": f"case-files/{c['cat']}/{c['slug']}.html", "longUrl": long_url(c),
             "en": {"title": c["title"], "summary": c["summary"], "region": c["region"]},
             "ar": {"title": t, "summary": s, "region": r},
         })
@@ -124,16 +136,16 @@ def index_page():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CCG Case Files | Cataleya Council for Governance</title>
-<meta name="description" content="CCG Case Files: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
-<meta property="og:title" content="CCG Case Files">
+<title>CCG Case Studies | Cataleya Council for Governance</title>
+<meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
+<meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
 {topbar('', 'index.html')}
 <section class="hero"><div class="wrap">
-  <span class="eyebrow" id="t-eyebrow">CCG Case Files</span>
+  <span class="eyebrow" id="t-eyebrow">CCG Case Studies</span>
   <h1 id="t-title">Real cases. Real lessons.</h1>
   <p class="tagline" id="t-tagline">Your daily dose of digital intellect</p>
   <p class="lead" id="t-lead"></p>
@@ -150,7 +162,7 @@ def index_page():
 </main>
 <footer class="site"><div class="wrap"><span id="t-footer"></span><span>ccg-global.github.io</span></div></footer>
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=4"></script>
+<script src="assets/app.js?v=5"></script>
 </body>
 </html>
 """

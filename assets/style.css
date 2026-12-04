@@ -122,3 +122,20 @@ html[lang="ar"] .hero .tagline { font-style: normal; }
 html[lang="ar"] .hero .tagline::before { content: "\00AB"; }
 html[lang="ar"] .hero .tagline::after { content: "\00BB"; }
 .hero p.lead { max-width: 760px; text-align: justify; text-align-last: start; hyphens: auto; text-wrap: pretty; }
+
+/* brief + case study buttons */
+.card h3 a { color: inherit; text-decoration: none; }
+.card h3 a:hover { color: var(--gold); }
+.card .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: .55rem; }
+.card .foot { margin-top: 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .55rem 1rem; border-radius: 999px; font-weight: 700; font-size: .85rem; text-decoration: none; border: 1.5px solid var(--gold); white-space: nowrap; }
+.btn.brief { color: var(--gold); background: transparent; }
+.btn.brief:hover { background: rgba(217,185,138,.12); }
+.btn.long { background: var(--gold); color: var(--night); }
+.btn.long:hover { filter: brightness(1.08); }
+.btn.soon { background: transparent; color: rgba(247,243,236,.5); border-color: rgba(247,243,236,.25); border-style: dashed; cursor: default; }
+.btn.current { background: rgba(217,185,138,.15); color: var(--gold); cursor: default; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.3rem; }
+.hero .btn.soon { color: rgba(247,243,236,.55); }
+.hero p.lead { white-space: pre-line; }
+.card .actions .btn { flex: 1 1 auto; }

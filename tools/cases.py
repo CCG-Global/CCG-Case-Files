@@ -67,7 +67,7 @@ CASES = [
 <li><strong>2000 to 2001:</strong> online tax filing began, and the <a href="https://e-estonia.com/service/interoperability-services/">X-Road</a> data exchange went live.</li>
 <li><strong>2002:</strong> a mandatory ID card with a chip gave every citizen a secure digital identity and signature.</li>
 <li><strong>2014:</strong> Estonia became the first country to offer e-Residency to foreigners.</li>
-<li><strong>Today:</strong> about 99% of public services are available online around the clock (<a href="https://en.wikipedia.org/wiki/E-Estonia">overview</a>).</li>
+<li><strong>Today:</strong> about 99% of public services are available online around the clock (<a href="https://www.weforum.org/stories/2020/07/estonia-advanced-digital-society-here-s-how-that-helped-it-during-covid-19/">World Economic Forum, 2020</a>).</li>
 </ul>"""),
    ("2. Why it happened", """<ul>
 <li><strong>A fresh start:</strong> after independence in 1991, Estonia had to build a state from scratch, with little money and few civil servants.</li>
@@ -102,7 +102,7 @@ CASES = [
   "sources": [
    ("e-Estonia: X-Road interoperability services", "https://e-estonia.com/service/interoperability-services/"),
    ("e-Residency: 12th birthday facts (2026)", "https://www.e-resident.gov.ee/blog/posts/12th-birthday-facts-2026/"),
-   ("Wikipedia: e-Estonia", "https://en.wikipedia.org/wiki/E-Estonia"),
+   ("World Economic Forum (2020), Estonia is a digital society, and here is how that helped during COVID-19", "https://www.weforum.org/stories/2020/07/estonia-advanced-digital-society-here-s-how-that-helped-it-during-covid-19/"),
   ],
  },
  {
@@ -204,7 +204,7 @@ CASES = [
   "sections": [
    ("1. What happened", """<ul>
 <li><strong>23 October 2011:</strong> after the revolution, Tunisians elected a National Constituent Assembly.</li>
-<li><strong>26 January 2014:</strong> it adopted the constitution with <a href="https://en.wikipedia.org/wiki/Tunisian_Constitution_of_2014">200 votes for, 12 against and 4 abstentions</a>.</li>
+<li><strong>26 January 2014:</strong> it adopted the constitution with <a href="https://www.coe.int/en/web/venice-commission/-/event-1818">200 votes for, 12 against and 4 abstentions</a>.</li>
 <li><strong>2015:</strong> the National Dialogue Quartet, which brokered the compromise, won the Nobel Peace Prize.</li>
 <li><strong>25 July 2022:</strong> a referendum approved a new constitution, with 94.6% yes on <a href="https://www.loc.gov/item/global-legal-monitor/2022-08-23/tunisia-new-constitution-consolidates-powers-in-the-hands-of-the-president/">30.5% turnout</a>.</li>
 </ul>"""),
@@ -237,7 +237,7 @@ CASES = [
 </ul>"""),
   ],
   "sources": [
-   ("Wikipedia: Tunisian Constitution of 2014", "https://en.wikipedia.org/wiki/Tunisian_Constitution_of_2014"),
+   ("Council of Europe, Venice Commission (2014), Tunisia: new Constitution adopted and promulgated", "https://www.coe.int/en/web/venice-commission/-/event-1818"),
    ("Library of Congress: Tunisia's new constitution consolidates powers (2022)", "https://www.loc.gov/item/global-legal-monitor/2022-08-23/tunisia-new-constitution-consolidates-powers-in-the-hands-of-the-president/"),
   ],
  },
