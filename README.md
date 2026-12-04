@@ -20,9 +20,10 @@ Live site: https://ccg-global.github.io/CCG-Case-Files/
 `governance`, `economics`, `geopolitics`, `history`, `law`, `philosophy`
 
 ## Adding a Case File
-1. Add an entry to `tools/cases.py` (next CCG-CS number) and its Arabic title, summary and region to `tools/meta.py`.
-2. Run `python3 -I tools/build.py .` from the repository root.
-3. Commit and push. GitHub Pages republishes automatically.
+1. Add the full Arabic text as `tools/ar/<ID>.html`.
+2. Add an entry to `tools/cases.py` (next CCG-CS number) and its Arabic title, summary and region to `tools/meta.py`.
+3. Run `python3 -I tools/build.py .` from the repository root.
+4. Commit and push. GitHub Pages republishes automatically.
 
 ## Source stories
 Case Files CCG-CS-002 to 006 expand the "Case File" slide of the Canva designs "CCG Stories - <Category>".

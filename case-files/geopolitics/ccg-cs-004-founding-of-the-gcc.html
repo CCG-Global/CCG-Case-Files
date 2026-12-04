@@ -29,8 +29,55 @@
 </div></section>
 <main class="wrap article">
   <article class="body">
-    <div class="notice" id="ar-notice" style="display:none" lang="ar" dir="rtl">النسخة العربية الكاملة من هذا الملف قيد الإعداد. النص أدناه بالإنجليزية.</div>
-    <div lang="en" dir="ltr">
+    <div lang="ar" dir="rtl" id="ar-body" style="display:none">
+<h2>1. ماذا حدث</h2>
+<p>وقّعت ست ممالك وإمارات خليجية ميثاق مجلس التعاون في قمة أبوظبي في <a href="https://mei.edu/backgrounder/the-gulf-cooperation-council/">25 مايو 1981</a>، واتخذت من الرياض مقرًا للأمانة العامة.</p>
+
+<h2>2. لماذا حدث</h2>
+<ul>
+<li><strong>الثورة الإيرانية عام 1979</strong> وسعي إيران إلى تصديرها أثارا قلق حكام الخليج.</li>
+<li><strong>الحرب العراقية الإيرانية</strong> التي بدأت عام 1980 وضعت الحرب على أبواب المنطقة.</li>
+<li><strong>أنظمة متشابهة:</strong> ست دول ملكية ذات اقتصادات ومجتمعات وتهديدات متقاربة.</li>
+</ul>
+
+<h2>3. كيف يعمل</h2>
+<table>
+<tr><th>المجلس الأعلى</th><td>يضم رؤساء الدول، وتتطلب القرارات الجوهرية الإجماع.</td></tr>
+<tr><th>المجلس الوزاري</th><td>يضم وزراء الخارجية ويُعدّ السياسات.</td></tr>
+<tr><th>الأمانة العامة</th><td>مقرها الرياض، وتتولى العمل اليومي.</td></tr>
+<tr><th>القوة المشتركة</th><td>قوات درع الجزيرة، أُقرّت عام 1982، وهي اليوم القيادة العسكرية الموحدة.</td></tr>
+</table>
+
+<h2>4. ما النتائج</h2>
+<table>
+<tr><th>1983</th><td>منطقة تجارة حرة</td></tr>
+<tr><th>2003</th><td>إطلاق الاتحاد الجمركي</td></tr>
+<tr><th>2008</th><td>دخول السوق الخليجية المشتركة حيز التنفيذ</td></tr>
+<tr><th>2017 إلى 2021</th><td>قطعت السعودية والإمارات والبحرين (ومعها مصر) علاقاتها مع قطر، وانتهت الأزمة باتفاق العُلا في 5 يناير 2021</td></tr>
+<tr><th>2025</th><td>دخول التعرفة الجمركية الموحدة حيز التنفيذ</td></tr>
+</table>
+<p><strong>الحدود:</strong> تعثّرت العملة الموحدة بعد انسحاب عُمان (2006) والإمارات (2009)، وما زالت أسواق العمل منفصلة، وطُبّقت ضريبة القيمة المضافة بشكل متفاوت.</p>
+
+<h2>5. دروس للحوكمة اليوم</h2>
+<ol>
+<li><strong>التهديدات المشتركة تبني التحالفات، والمصالح المشتركة تُبقيها.</strong> عاشت التجارة وحرية التنقل أطول من الدافع الأمني الأصلي.</li>
+<li><strong>الإجماع يحمي السيادة لكنه يبطئ التكامل.</strong></li>
+<li><strong>التكامل يحتاج آلية لتسوية النزاعات.</strong> أظهرت أزمة 2017 كلفة غيابها.</li>
+</ol>
+<h2>أسئلة للنقاش</h2>
+<ul>
+<li>هل ينبغي لمجلس التعاون الانتقال من الإجماع إلى التصويت بالأغلبية في الشؤون الاقتصادية؟</li>
+<li>هل ما زالت العملة الخليجية الموحدة هدفًا يستحق السعي إليه؟</li>
+</ul>
+
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://mei.edu/backgrounder/the-gulf-cooperation-council/">معهد الشرق الأوسط: مجلس التعاون الخليجي (خلفية)</a></li>
+</ul>
+
+    <div class="cite"><strong>طريقة الاستشهاد:</strong> مجلس كاتاليا للحوكمة (2026). <em>تأسيس مجلس التعاون الخليجي</em>. ملفات الحالة، CCG-CS-004، الإصدار 1.0.</div>
+    </div>
+    <div lang="en" dir="ltr" id="en-body">
 <h2>1. What happened</h2>
 <p>Six Gulf monarchies signed the GCC charter at a summit in Abu Dhabi on <a href="https://mei.edu/backgrounder/the-gulf-cooperation-council/">25 May 1981</a> and placed its secretariat in Riyadh.</p>
 <h2>2. Why it happened</h2>
@@ -85,7 +132,7 @@
 function set(x){l=x;localStorage.setItem('ccg-lang',x);var r=document.documentElement;r.lang=x;r.dir=x==='ar'?'rtl':'ltr';
 document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute('data-'+x);});
 document.querySelectorAll('[data-href-en]').forEach(function(el){el.href=el.getAttribute('data-href-'+x);});
-var n=document.getElementById('ar-notice');if(n)n.style.display=x==='ar'?'block':'none';
+var n=document.getElementById('ar-notice');if(n)n.style.display=x==='ar'?'block':'none';var ab=document.getElementById('ar-body'),eb=document.getElementById('en-body');if(ab){ab.style.display=x==='ar'?'block':'none';eb.style.display=x==='ar'?'none':'block';}
 document.getElementById('lang').textContent=x==='ar'?'English':'العربية';
 var u=new URL(location.href);u.searchParams.set('lang',x);history.replaceState(null,'',u);}
 document.getElementById('lang').onclick=function(){set(l==='en'?'ar':'en');};set(l);})();

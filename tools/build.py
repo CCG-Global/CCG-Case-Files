@@ -34,7 +34,7 @@ PAGE_JS = """<script>
 function set(x){l=x;localStorage.setItem('ccg-lang',x);var r=document.documentElement;r.lang=x;r.dir=x==='ar'?'rtl':'ltr';
 document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute('data-'+x);});
 document.querySelectorAll('[data-href-en]').forEach(function(el){el.href=el.getAttribute('data-href-'+x);});
-var n=document.getElementById('ar-notice');if(n)n.style.display=x==='ar'?'block':'none';
+var n=document.getElementById('ar-notice');if(n)n.style.display=x==='ar'?'block':'none';var ab=document.getElementById('ar-body'),eb=document.getElementById('en-body');if(ab){ab.style.display=x==='ar'?'block':'none';eb.style.display=x==='ar'?'none':'block';}
 document.getElementById('lang').textContent=x==='ar'?'English':'العربية';
 var u=new URL(location.href);u.searchParams.set('lang',x);history.replaceState(null,'',u);}
 document.getElementById('lang').onclick=function(){set(l==='en'?'ar':'en');};set(l);})();
@@ -48,6 +48,13 @@ def body_html(c):
         out.append(f"<h2>{e(h)}</h2>\n{content}")
     out.append("<h2>Sources</h2>\n<ul>" + "".join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in c["sources"]) + "</ul>")
     return "\n".join(out)
+
+def ar_block(c, ar_title):
+    f = os.path.join(HERE, "ar", c["id"] + ".html")
+    if not os.path.exists(f):
+        return '    <div class="notice" id="ar-notice" style="display:none" lang="ar" dir="rtl">النسخة العربية الكاملة من هذا الملف قيد الإعداد. النص أدناه بالإنجليزية.</div>'
+    return ('    <div lang="ar" dir="rtl" id="ar-body" style="display:none">\n' + open(f).read() +
+            f'\n    <div class="cite"><strong>طريقة الاستشهاد:</strong> مجلس كاتاليا للحوكمة (2026). <em>{e(ar_title)}</em>. ملفات الحالة، {c["id"]}، الإصدار 1.0.</div>\n    </div>')
 
 def case_page(c):
     ar_title, ar_summary, ar_region = AR[c["id"]]
@@ -80,8 +87,8 @@ def case_page(c):
 </div></section>
 <main class="wrap article">
   <article class="body">
-    <div class="notice" id="ar-notice" style="display:none" lang="ar" dir="rtl">النسخة العربية الكاملة من هذا الملف قيد الإعداد. النص أدناه بالإنجليزية.</div>
-    <div lang="en" dir="ltr">
+{ar_block(c, ar_title)}
+    <div lang="en" dir="ltr" id="en-body">
 {body_html(c)}
     <div class="cite"><strong>How to cite:</strong> Cataleya Council for Governance (2026). <em>{e(c['title'])}</em>. CCG Case Files, {c['id']}, version 1.0.</div>
     </div>
