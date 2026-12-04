@@ -1,0 +1,13 @@
+{
+ "title_en": "Children per woman: South Korea vs. key thresholds",
+ "title_ar": "عدد الأطفال لكل امرأة: كوريا الجنوبية مقارنة بالعتبات الرئيسية",
+ "unit_en": "(births per woman)",
+ "unit_ar": "(مواليد لكل امرأة)",
+ "source_en": "Sources: Statistics Korea via Al Jazeera (2025), <a href=\"https://www.aljazeera.com/features/2025/3/3/how-south-korea-raised-its-birthrate-love-bingo-parental-support-and-more\">How did South Korea start producing more babies after long decline?</a>; thresholds from UN News (2024), <a href=\"https://news.un.org/en/story/2024/07/1151971\">World Population Prospects 2024</a>.",
+ "source_ar": "المصادر: هيئة الإحصاء الكورية عبر الجزيرة (2025)، <a href=\"https://www.aljazeera.com/features/2025/3/3/how-south-korea-raised-its-birthrate-love-bingo-parental-support-and-more\">كيف بدأت كوريا الجنوبية إنجاب مزيد من الأطفال بعد تراجع طويل؟</a>؛ والعتبات من أخبار الأمم المتحدة (2024)، <a href=\"https://news.un.org/en/story/2024/07/1151971\">التوقعات السكانية العالمية 2024</a>.",
+ "data": [["South Korea, 2024", 0.75], ["Ultra-low fertility threshold", 1.4], ["Replacement level", 2.1]],
+ "label_en": ["South Korea, 2024", "Ultra-low fertility threshold", "Replacement level"],
+ "label_ar": ["كوريا الجنوبية، 2024", "عتبة الخصوبة المنخفضة جدًا", "مستوى الإحلال"],
+ "label_width": 210,
+ "highlight": 0
+}
