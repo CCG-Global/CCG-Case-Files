@@ -122,7 +122,7 @@ def case_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=12">
+<link rel="stylesheet" href="../../assets/style.css?v=13">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -226,7 +226,7 @@ def long_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=12">
+<link rel="stylesheet" href="../../assets/style.css?v=13">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -288,7 +288,7 @@ def index_page():
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="assets/style.css?v=12">
+<link rel="stylesheet" href="assets/style.css?v=13">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -302,7 +302,7 @@ def index_page():
 </div></section>
 <dialog class="guide" id="guide" aria-labelledby="guide-title">
   <div class="guide-head"><h2 id="guide-title">Navigation guide</h2><button class="guide-close" id="guide-close" type="button" aria-label="Close">&times;</button></div>
-  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=2"></video>
+  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=3"></video>
   <ol class="guide-steps" id="guide-steps"></ol>
 </dialog>
 <main class="wrap">
@@ -317,7 +317,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=12"></script>
+<script src="assets/app.js?v=13"></script>
 </body>
 </html>
 """
