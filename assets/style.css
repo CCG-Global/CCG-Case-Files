@@ -114,7 +114,7 @@ footer.site .wrap { padding-top: 1.5rem; padding-bottom: 1.5rem; display: flex; 
 .card .foot .id { margin-inline-end: .6rem; }
 .card p { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
 /* Logo + hero text */
-.brand .logo { height: 46px; width: auto; display: block; }
+.brand .logo { height: 38px; max-height: 38px; flex: none; width: auto; display: block; }
 .hero .tagline { font-style: italic; color: var(--gold); font-size: 1.25rem; margin: 0 0 1.1rem; letter-spacing: .01em; }
 html[lang="ar"] .hero .tagline { font-style: normal; }
 .hero .tagline::before { content: "\201C"; margin-inline-end: .15rem; }
