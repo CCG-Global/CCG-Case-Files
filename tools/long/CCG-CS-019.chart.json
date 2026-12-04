@@ -1,0 +1,13 @@
+{
+ "title_en": "Oil flowing through the world's main sea chokepoints, first half of 2025",
+ "title_ar": "النفط العابر لأهم الممرات البحرية الحرجة في العالم، النصف الأول من 2025",
+ "unit_en": "(million barrels per day; Panama is fiscal year 2025)",
+ "unit_ar": "(مليون برميل يوميًا؛ بنما للسنة المالية 2025)",
+ "source_en": "Source: US Energy Information Administration (2026), <a href=\"https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints\">World oil transit chokepoints</a>.",
+ "source_ar": "المصدر: إدارة معلومات الطاقة الأمريكية (2026)، <a href=\"https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints\">ممرات عبور النفط الحرجة في العالم</a>.",
+ "data": [["Strait of Malacca", 23.2], ["Strait of Hormuz", 20.9], ["Suez Canal and SUMED pipeline", 4.9], ["Bab el-Mandeb", 4.2], ["Panama Canal", 2.3]],
+ "label_en": ["Strait of Malacca", "Strait of Hormuz", "Suez Canal and SUMED pipeline", "Bab el-Mandeb", "Panama Canal"],
+ "label_ar": ["مضيق ملقا", "مضيق هرمز", "قناة السويس وخط سوميد", "باب المندب", "قناة بنما"],
+ "label_width": 220,
+ "highlight": 1
+}
