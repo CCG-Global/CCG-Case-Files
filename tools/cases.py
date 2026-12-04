@@ -242,3 +242,11 @@ CASES = [
   ],
  },
 ]
+
+# Cases added from the CCG Feeds folder: one file per case in tools/cases_extra/<ID>.py,
+# each defining CASE = {...} in the same shape as the entries above.
+import glob as _glob, os as _os, importlib.util as _ilu
+for _f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "cases_extra", "CCG-CS-*.py"))):
+    _spec = _ilu.spec_from_file_location(_os.path.basename(_f)[:-3].replace("-", "_"), _f)
+    _m = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_m)
+    CASES.append(_m.CASE)

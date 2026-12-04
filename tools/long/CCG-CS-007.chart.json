@@ -1,0 +1,33 @@
+{
+ "title_en": "Maximum fines under the EU AI Act, by type of breach",
+ "title_ar": "الحد الأقصى للغرامات في قانون الذكاء الاصطناعي الأوروبي حسب نوع المخالفة",
+ "unit_en": "(% of global annual turnover)",
+ "unit_ar": "(% من الإيرادات السنوية العالمية)",
+ "source_en": "Source: <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\">Regulation (EU) 2024/1689</a>, Article 99. The fixed amounts are €35m, €15m and €7.5m; the higher figure applies.",
+ "source_ar": "المصدر: <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\">اللائحة الأوروبية 2024/1689</a>، المادة 99. المبالغ الثابتة 35 و15 و7.5 مليون يورو، ويُطبَّق الأعلى منهما.",
+ "data": [
+  [
+   "Banned practices",
+   7
+  ],
+  [
+   "Other obligations",
+   3
+  ],
+  [
+   "False information",
+   1
+  ]
+ ],
+ "highlight": 0,
+ "label_en": [
+  "Banned practices",
+  "Other obligations",
+  "False information"
+ ],
+ "label_ar": [
+  "الممارسات المحظورة",
+  "الالتزامات الأخرى",
+  "معلومات مضللة"
+ ]
+}

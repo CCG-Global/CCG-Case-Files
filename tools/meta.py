@@ -27,5 +27,12 @@ AR_KEYWORDS = {
  "CCG-CS-006": "صياغة الدساتير، التحول الديمقراطي، الربيع العربي، الفصل بين السلطات",
 }
 
+# Arabic metadata for cases in tools/cases_extra/<ID>.py comes from their "ar" and "ar_keywords" fields.
+import glob as _glob, os as _os, importlib.util as _ilu
+for _f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "cases_extra", "CCG-CS-*.py"))):
+    _spec = _ilu.spec_from_file_location("meta_" + _os.path.basename(_f)[:-3].replace("-", "_"), _f)
+    _m = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_m)
+    AR[_m.CASE["id"]] = tuple(_m.CASE["ar"]); AR_KEYWORDS[_m.CASE["id"]] = _m.CASE["ar_keywords"]
+
 # Social links. Leave empty to hide the icon.
 SOCIAL = {"instagram": "https://www.instagram.com/ccg.digital/"}
