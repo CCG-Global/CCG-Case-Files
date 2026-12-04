@@ -27,3 +27,15 @@ Live site: https://ccg-global.github.io/CCG-Case-Files/
 
 ## Source stories
 Case Studies CCG-CS-002 to 006 expand the "Case Study" slide of the Canva designs "CCG Stories - <Category>".
+
+
+## Full Case Studies
+
+Each topic has a short brief (`case-files/`) and a full Case Study (`case-studies/`).
+Full Case Studies are written in `tools/long/<ID>.en.html` and `tools/long/<ID>.ar.html`
+(10 parts: summary and key facts, timeline, actors, how it worked, results with a chart,
+criticisms, comparison incl. a Gulf/Arab angle, lessons, discussion questions, references).
+An optional `tools/long/<ID>.chart.json` is rendered as a bar chart at `<!--CHART-->`.
+Every page has a "Download PDF" button with a branded print layout.
+
+Sourcing rule: never cite Wikipedia. Use official and institutional sites, books, papers or interviews.

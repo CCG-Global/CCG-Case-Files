@@ -1,0 +1,12 @@
+{
+ "title_en": "Voter turnout in Tunisia's national votes",
+ "title_ar": "نسبة المشاركة في الاستحقاقات الوطنية في تونس",
+ "unit_en": "(% of registered voters)",
+ "unit_ar": "(% من الناخبين المسجلين)",
+ "source_en": "Source: IFES ElectionGuide, <a href=\"https://electionguide.org/countries/id/217\">Tunisia</a>.",
+ "source_ar": "المصدر: المؤسسة الدولية للنظم الانتخابية (IFES)، <a href=\"https://electionguide.org/countries/id/217\">دليل الانتخابات: تونس</a>.",
+ "label_en": ["2011 Constituent Assembly", "2014 Parliament", "2019 Parliament", "2022 Referendum", "2022 Parliament", "2024 Presidential"],
+ "label_ar": ["المجلس التأسيسي 2011", "البرلمان 2014", "البرلمان 2019", "استفتاء 2022", "البرلمان 2022", "الرئاسية 2024"],
+ "data": [["a", 52.0], ["b", 67.7], ["c", 41.7], ["d", 30.5], ["e", 11.2], ["f", 28.8]],
+ "highlight": 1
+}
