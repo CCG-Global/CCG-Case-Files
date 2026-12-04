@@ -1,11 +1,11 @@
 CASE = {
   "id": "CCG-CS-009", "slug": "ccg-cs-009-eu-carbon-border-tax", "cat": "economics",
   "topic": "Economics and Finance", "region": "Europe, European Union",
-  "title": "The EU Carbon Border Tax (CBAM)",
+  "title": "Will Europe's Carbon Tax Hit Gulf Exports? The EU's CBAM",
   "story": "CCG Stories Batch 3 - Economics - T3 Carbon Border Tax",
   "summary": "Since 1 January 2026, importers of cement, steel, aluminium, fertilisers, electricity and hydrogen into the EU must pay for the carbon emitted to make them, at a price that tracks the EU carbon market: €75.36 a tonne in the first quarter. Carbon is becoming a cost of trade for every exporter to Europe.",
   "keywords": "carbon border adjustment; CBAM; carbon pricing; trade policy; EU ETS; carbon leakage",
-  "ar": ("ضريبة الكربون الأوروبية على الحدود",
+  "ar": ("هل تصيب ضريبة الكربون الأوروبية صادرات الخليج؟ آلية الكربون على الحدود",
          "منذ 1 يناير 2026، يدفع مستوردو الإسمنت والحديد والصلب والألمنيوم والأسمدة والكهرباء والهيدروجين إلى الاتحاد الأوروبي ثمن الكربون المنبعث في إنتاجها، بسعر يتبع سوق الكربون الأوروبية: 75.36 يورو للطن في الربع الأول. أصبح الكربون كلفة تجارية على كل مصدّر إلى أوروبا.",
          "أوروبا، الاتحاد الأوروبي"),
   "ar_keywords": "آلية تعديل حدود الكربون، تسعير الكربون، السياسة التجارية، نظام تداول الانبعاثات الأوروبي، تسرّب الكربون",

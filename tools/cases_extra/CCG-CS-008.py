@@ -1,11 +1,11 @@
 CASE = {
   "id": "CCG-CS-008", "slug": "ccg-cs-008-georgia-blockchain-land-registry", "cat": "governance",
   "topic": "Governance and Public Administration", "region": "Caucasus, Georgia",
-  "title": "Georgia's Blockchain Land Registry",
+  "title": "Can Blockchain Stop Land Theft? Georgia's Land Registry",
   "story": "CCG Stories Batch 3 - Governance - T4 Blockchain Records",
   "summary": "In 2016 Georgia's National Agency of Public Registry added a blockchain layer to its land registry, giving every title a digital fingerprint that no one can quietly change. By 2018 about 1.5 million titles were anchored on the chain. The real win, though, came from a decade of reform before the technology.",
   "keywords": "land registry; blockchain; property rights; anti-corruption; digital government",
-  "ar": ("سجلّ الأراضي على البلوك تشين في جورجيا",
+  "ar": ("هل يمنع البلوك تشين سرقة الأراضي؟ سجل الأراضي في جورجيا",
          "في 2016 أضافت الوكالة الوطنية للسجل العام في جورجيا طبقة بلوك تشين إلى سجل الأراضي، فصار لكل سند بصمة رقمية لا يمكن تغييرها خفية. وبحلول 2018 ثُبّت نحو 1.5 مليون سند على السلسلة، لكن المكسب الحقيقي جاء من إصلاحات سبقت التقنية بعقد كامل.",
          "القوقاز، جورجيا"),
   "ar_keywords": "سجل الأراضي، البلوك تشين، حقوق الملكية، مكافحة الفساد، الحكومة الرقمية",

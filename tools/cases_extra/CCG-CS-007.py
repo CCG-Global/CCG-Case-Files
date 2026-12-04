@@ -1,11 +1,11 @@
 CASE = {
   "id": "CCG-CS-007", "slug": "ccg-cs-007-eu-ai-act", "cat": "governance",
   "topic": "Governance and Public Administration", "region": "Europe, European Union",
-  "title": "The EU AI Act: Who Checks the AI?",
+  "title": "Who Checks the AI? The EU AI Act",
   "story": "CCG Stories Batch 3 - Governance - T3 AI Rules",
   "summary": "In force since 1 August 2024, the EU AI Act is the world's first broad law on artificial intelligence. It sorts AI by risk, bans a few uses outright, sets strict checks on high-risk systems such as hiring and credit scoring, and reaches any company whose AI is used in the EU, with fines of up to 7% of global turnover.",
   "keywords": "artificial intelligence; AI Act; risk-based regulation; Brussels effect; algorithmic accountability",
-  "ar": ("قانون الذكاء الاصطناعي الأوروبي: من يراقب الخوارزميات؟",
+  "ar": ("من يراقب الخوارزميات؟ قانون الذكاء الاصطناعي الأوروبي",
          "يسري منذ 1 أغسطس 2024، وهو أول قانون شامل للذكاء الاصطناعي في العالم. يصنّف الأنظمة حسب درجة الخطورة، ويحظر بعض الاستخدامات، ويفرض رقابة صارمة على الأنظمة عالية الخطورة مثل التوظيف ومنح القروض، وتصل غراماته إلى 7% من الإيرادات العالمية.",
          "أوروبا، الاتحاد الأوروبي"),
   "ar_keywords": "الذكاء الاصطناعي، قانون الذكاء الاصطناعي، التنظيم القائم على المخاطر، تأثير بروكسل، المساءلة الخوارزمية",

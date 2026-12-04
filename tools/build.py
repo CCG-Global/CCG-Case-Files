@@ -13,7 +13,7 @@ e = html.escape
 cs001 = {
   "id": "CCG-CS-001", "slug": "ccg-cs-001-singapore-sovereign-wealth-funds", "cat": "economics",
   "topic": "Economic Governance", "region": "Asia, Singapore",
-  "title": "Singapore's Sovereign Wealth Funds",
+  "title": "Can a Country Live Off Its Savings? Singapore's Wealth Funds",
   "summary": "How GIC, Temasek and a constitutional spending rule turned Singapore's national savings into 17% of government revenue.",
   "keywords": "sovereign wealth fund; fiscal rules; reserves; GIC; Temasek; public finance",
   "raw_body": open(os.path.join(HERE, "cs001_body.html")).read(),

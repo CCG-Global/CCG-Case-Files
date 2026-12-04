@@ -1,11 +1,11 @@
 CASE = {
   "id": "CCG-CS-010", "slug": "ccg-cs-010-raw-in-finished-out", "cat": "economics",
   "topic": "Economics and Finance", "region": "Global, Indonesia and West Africa",
-  "title": "Raw In, Finished Out: Who Earns From Commodities?",
+  "title": "Why Sell Raw When You Could Sell Finished? Indonesia's Nickel Bet",
   "story": "CCG Stories Batch 3 - Economics - T4 Raw In Finished Out",
   "summary": "Côte d'Ivoire and Ghana grow about 60% of the world's cocoa, yet farmers get about 6% of what you pay for a chocolate bar. Two in three developing countries still depend on raw commodities. In 2020 Indonesia banned raw nickel ore exports to force processing at home, and value added from nickel rose from $1.4 billion to $34.8 billion by 2023, at a cost in pollution, a WTO ruling and dependence on Chinese investors.",
   "keywords": "commodity dependence; value addition; industrial policy; export bans; resource nationalism; nickel; cocoa",
-  "ar": ("المادة الخام تخرج والمنتج المصنّع يعود: من يربح من السلع الأولية؟",
+  "ar": ("لماذا تبيع خامًا إن كان بإمكانك بيعه مصنّعًا؟ رهان إندونيسيا على النيكل",
          "تزرع كوت ديفوار وغانا نحو 60% من كاكاو العالم، لكن المزارعين يحصلون على نحو 6% من سعر لوح الشوكولاتة. وفي 2020 حظرت إندونيسيا تصدير خام النيكل لفرض تصنيعه محليًا، فارتفعت القيمة المضافة من 1.4 إلى 34.8 مليار دولار بحلول 2023، بثمن من التلوث وحكم من منظمة التجارة العالمية واعتماد على المستثمرين الصينيين.",
          "عالمي، إندونيسيا وغرب أفريقيا"),
   "ar_keywords": "الاعتماد على السلع الأولية، القيمة المضافة، السياسة الصناعية، حظر التصدير، القومية الاقتصادية للموارد، النيكل، الكاكاو",

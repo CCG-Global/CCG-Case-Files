@@ -4,7 +4,7 @@ CASES = [
  {
   "id": "CCG-CS-002", "slug": "ccg-cs-002-norway-oil-fund", "cat": "economics",
   "topic": "Economic Governance", "region": "Europe, Norway",
-  "title": "Norway's Oil Fund",
+  "title": "How Do You Stop Oil Money Running Out? Norway's Oil Fund",
   "story": "CCG Stories - Economics",
   "summary": "Norway puts its petroleum revenue into a global fund for future generations and lets the budget draw only about 3% of the fund a year, roughly its expected real return. The fund was worth NOK 22,683 billion (about 22.7 trillion kroner) on 30 June 2026.",
   "keywords": "sovereign wealth fund; fiscal rule; oil revenue; Government Pension Fund Global; NBIM",
@@ -58,7 +58,7 @@ CASES = [
  {
   "id": "CCG-CS-003", "slug": "ccg-cs-003-estonia-digital-state", "cat": "governance",
   "topic": "Governance and Public Administration", "region": "Europe, Estonia",
-  "title": "Estonia's Digital State",
+  "title": "Could Your Whole Government Fit in Your Phone? Estonia's Digital State",
   "story": "CCG Stories - Governance",
   "summary": "Since 2001 Estonia's X-Road platform has linked public databases so citizens give their data only once, and e-Residency opened Estonian digital services to the world in 2014. Today almost every public service is online, and nearly 147,000 e-residents have founded more than 45,000 companies.",
   "keywords": "digital government; X-Road; e-Residency; digital identity; public administration",
@@ -108,7 +108,7 @@ CASES = [
  {
   "id": "CCG-CS-004", "slug": "ccg-cs-004-founding-of-the-gcc", "cat": "geopolitics",
   "topic": "Geopolitics and International Relations", "region": "Middle East, Gulf",
-  "title": "The Founding of the GCC",
+  "title": "Why Did Six Gulf States Join Forces in 1981? The Founding of the GCC",
   "story": "CCG Stories - Geopolitics",
   "summary": "On 25 May 1981 in Abu Dhabi, Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman founded the Gulf Cooperation Council. Born from security fears, it went on to build a customs union and common market, survived a three-year internal rift, and still lacks a single currency.",
   "keywords": "Gulf Cooperation Council; regional integration; Gulf security; customs union",
@@ -151,7 +151,7 @@ CASES = [
  {
   "id": "CCG-CS-005", "slug": "ccg-cs-005-house-of-wisdom", "cat": "history",
   "topic": "History and Civilizations", "region": "Middle East, Iraq",
-  "title": "The House of Wisdom",
+  "title": "How Did Translation Make Baghdad the World's Science Capital? The House of Wisdom",
   "story": "CCG Stories - History",
   "summary": "In ninth-century Abbasid Baghdad, the court library known as the House of Wisdom (Bayt al-Hikma) peaked under caliph al-Ma'mun (813-833), as scholars translated Greek, Persian and Indian works into Arabic and built on them. Historians now debate how central the library itself was, but the translation movement around it reshaped science.",
   "keywords": "Abbasid Caliphate; Bayt al-Hikma; translation movement; science; al-Ma'mun",
@@ -197,7 +197,7 @@ CASES = [
  {
   "id": "CCG-CS-006", "slug": "ccg-cs-006-tunisia-2014-constitution", "cat": "law",
   "topic": "Law and Society", "region": "North Africa, Tunisia",
-  "title": "Tunisia's 2014 Constitution",
+  "title": "Is a Good Constitution Enough to Save a Democracy? Tunisia 2014",
   "story": "CCG Stories - Law and Society",
   "summary": "On 26 January 2014, after two years of negotiation, Tunisia's 217-member National Constituent Assembly adopted a new constitution by 200 votes to 12. Hailed as the Arab Spring's most democratic charter, it was replaced in 2022 by a text that concentrated power in the presidency.",
   "keywords": "constitution-making; democratic transition; Arab Spring; separation of powers",

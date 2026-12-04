@@ -1,11 +1,11 @@
 CASE = {
   "id": "CCG-CS-011", "slug": "ccg-cs-011-critical-minerals", "cat": "geopolitics",
   "topic": "Geopolitics and International Relations", "region": "Global, China",
-  "title": "Critical Minerals: Whoever Controls the Refinery",
+  "title": "What Happens When One Country Owns the Refinery? Critical Minerals",
   "story": "CCG Stories Batch 3 - Geopolitics - T3 Critical Minerals",
   "summary": "Mining of lithium, cobalt, copper and rare earths is spread across the world, but refining is not: the top refining country holds on average about 70% of the market for key energy minerals, and China refines around 90% of rare earths. When China tightened export controls in 2025, some carmakers had to pause production. Countries are now racing to diversify.",
   "keywords": "critical minerals; rare earths; supply chains; export controls; economic security; energy transition",
-  "ar": ("المعادن الحرجة: من يملك المصفاة يملك المستقبل",
+  "ar": ("ماذا يحدث حين تملك دولة واحدة المصفاة؟ المعادن الحرجة",
          "يتوزّع تعدين الليثيوم والكوبالت والنحاس والعناصر الأرضية النادرة حول العالم، لكن التكرير ليس كذلك: تستحوذ الدولة الأولى في التكرير على نحو 70% في المتوسط من سوق المعادن الرئيسية للطاقة، وتكرّر الصين نحو 90% من العناصر الأرضية النادرة. وحين شدّدت الصين قيود التصدير عام 2025 اضطرت بعض شركات السيارات إلى وقف الإنتاج.",
          "عالمي، الصين"),
   "ar_keywords": "المعادن الحرجة، العناصر الأرضية النادرة، سلاسل الإمداد، قيود التصدير، الأمن الاقتصادي، التحوّل في الطاقة",
