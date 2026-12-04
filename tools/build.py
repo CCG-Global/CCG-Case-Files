@@ -25,7 +25,7 @@ FOOT = """<footer class="site"><div class="wrap"><span data-en="© 2026 Cataleya
 
 def topbar(prefix, home):
     return f"""<header class="topbar"><div class="wrap">
-  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG"><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Files" data-ar="ملفات الحالة" id="t-site">Case Files</strong></span></a>
+  <a class="brand" href="{home}"><img class="logo" src="{prefix}assets/ccg-logo.png" alt="CCG" width="34" height="46" style="height:46px;width:auto;max-height:46px"><span class="name"><small data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة" id="t-council">Cataleya Council for Governance</small><strong data-en="Case Files" data-ar="ملفات الحالة" id="t-site">Case Files</strong></span></a>
   <button class="lang-btn" id="lang" type="button">العربية</button>
 </div></header>"""
 
@@ -75,7 +75,7 @@ def case_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])} | CCG Case Files">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/style.css?v=3">
 </head>
 <body>
 {topbar('../../', '../../index.html')}
@@ -128,7 +128,7 @@ def index_page():
 <meta name="description" content="CCG Case Files: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Files">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -150,7 +150,7 @@ def index_page():
 </main>
 <footer class="site"><div class="wrap"><span id="t-footer"></span><span>ccg-global.github.io</span></div></footer>
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>
 """
