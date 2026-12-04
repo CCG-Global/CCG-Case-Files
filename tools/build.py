@@ -34,9 +34,23 @@ def footer(prefix, copy_id=False):
     cid = ' id="t-footer"' if copy_id else ""
     return f"""<footer class="site"><div class="wrap">
   <div class="f-brand"><img src="{prefix}assets/ccg-logo.png" alt="CCG" width="30" height="40" style="height:40px;width:auto"><div><strong data-en="Cataleya Council for Governance" data-ar="مجلس كاتاليا للحوكمة">Cataleya Council for Governance</strong><em data-en="Your daily dose of digital intellect" data-ar="جرعتك اليومية من الفكر الرقمي">Your daily dose of digital intellect</em></div></div>
-  <nav class="f-links"><a href="{prefix}index.html" data-en="Case Studies" data-ar="دراسات الحالة">Case Studies</a>{ig_link("f-ig")}</nav>
+  <nav class="f-links"><a href="{prefix}index.html" data-en="Case Studies" data-ar="دراسات الحالة">Case Studies</a><a href="{prefix}dialogues/index.html" data-en="Dialogues" data-ar="الحوارات">Dialogues</a>{ig_link("f-ig")}</nav>
   <div class="f-copy"><span{cid} data-en="© 2026 Cataleya Council for Governance (CCG). Published for education and research." data-ar="© 2026 مجلس كاتاليا للحوكمة (CCG). يُنشر لأغراض تعليمية وبحثية.">© 2026 Cataleya Council for Governance (CCG). Published for education and research.</span></div>
 </div></footer>"""
+
+CARET = '<svg class="caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+SECTIONS = [("cases", "index.html", "CCG Case Studies", "دراسات الحالة"),
+            ("dialogues", "dialogues/index.html", "CCG Dialogues", "حوارات CCG")]
+
+def switcher(prefix, current):
+    cur = [x for x in SECTIONS if x[0] == current][0]
+    items = "".join(
+        f'<a class="sw-item{" active" if k == current else ""}" href="{prefix}{href}"{" aria-current=\"page\"" if k == current else ""} data-en="{en}" data-ar="{ar}">{en}</a>'
+        for k, href, en, ar in SECTIONS)
+    sid = ' id="t-eyebrow"' if current == "cases" else f' data-en="{cur[2]}" data-ar="{cur[3]}"'
+    return f"""<details class="sw" id="sw"><summary class="eyebrow section"><span{sid}>{cur[2]}</span>{CARET}</summary>
+    <nav class="sw-menu" aria-label="Sections">{items}</nav></details>
+<script>(function(){{var d=document.getElementById('sw');document.addEventListener('click',function(e){{if(d.open&&!d.contains(e.target))d.open=false;}});document.addEventListener('keydown',function(e){{if(e.key==='Escape')d.open=false;}});}})();</script>"""
 
 def cover(c, kind_en, kind_ar, mins=None):
     ar_title, ar_summary, _ = AR[c["id"]]
@@ -122,7 +136,7 @@ def case_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=14">
+<link rel="stylesheet" href="../../assets/style.css?v=15">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -226,7 +240,7 @@ def long_page(c):
 <link rel="manifest" href="../../manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="../../assets/style.css?v=14">
+<link rel="stylesheet" href="../../assets/style.css?v=15">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -288,13 +302,12 @@ def index_page():
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f2927">
 <meta name="apple-mobile-web-app-title" content="CCG">
-<link rel="stylesheet" href="assets/style.css?v=14">
+<link rel="stylesheet" href="assets/style.css?v=15">
 </head>
 <body>
 {topbar('', 'index.html')}
 <section class="hero"><div class="wrap">
-  <!-- Section switch: add more pills here later (Dialogues, News, ...) -->
-  <nav class="sections" aria-label="Sections"><a class="eyebrow section active" href="index.html" id="t-eyebrow" aria-current="page">CCG Case Studies</a></nav>
+  {switcher('', 'cases')}
   <h1 id="t-title">Real cases. Real lessons.</h1>
   <p class="tagline" id="t-tagline">Your daily dose of digital intellect</p>
   <p class="lead" id="t-lead"></p>
@@ -317,7 +330,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=14"></script>
+<script src="assets/app.js?v=15"></script>
 </body>
 </html>
 """
@@ -330,4 +343,7 @@ for c in ALL:
         d2 = os.path.join(REPO, "case-studies", c["cat"]); os.makedirs(d2, exist_ok=True)
         open(os.path.join(d2, c["slug"] + ".html"), "w").write(long_page(c))
 open(os.path.join(REPO, "index.html"), "w").write(index_page())
+from dialogues import dialogues_page
+os.makedirs(os.path.join(REPO, "dialogues"), exist_ok=True)
+open(os.path.join(REPO, "dialogues", "index.html"), "w").write(dialogues_page(topbar, footer, switcher, PAGE_JS))
 print("built", len(ALL), "case files")

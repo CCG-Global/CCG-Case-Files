@@ -287,3 +287,44 @@ dialog.guide video { display: block; width: 100%; height: auto; background: #000
 @media (max-width: 700px) { .body table:not(.compare) { display: block; max-width: 100%; overflow-x: auto; } .tscroll::after { content: ''; } }
 .body svg, .body img { max-width: 100%; height: auto; }
 .body { overflow-wrap: break-word; }
+
+/* ============ Section switcher (dropdown pill) ============ */
+.sw { position: relative; display: inline-block; z-index: 5; }
+.sw summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .5rem; user-select: none; }
+.sw summary::-webkit-details-marker { display: none; }
+.sw summary:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+.sw .caret { transition: transform .15s; }
+.sw[open] .caret { transform: rotate(180deg); }
+.sw-menu { position: absolute; top: calc(100% + .5rem); inset-inline-start: 0; min-width: 240px; background: var(--night); border: 1px solid rgba(217,185,138,.45); border-radius: 12px; padding: .4rem; box-shadow: 0 20px 40px -18px rgba(0,0,0,.6); display: flex; flex-direction: column; }
+.sw-item { color: var(--cream); text-decoration: none; padding: .6rem .8rem; border-radius: 8px; font-weight: 500; font-size: .95rem; }
+.sw-item:hover { background: rgba(217,185,138,.14); color: var(--gold); }
+.sw-item.active { color: var(--gold); }
+.sw-item.active::after { content: " ✓"; }
+
+/* ============ CCG Dialogues page ============ */
+.dlg-soon { display: inline-block; margin-top: 1.6rem; border: 1px dashed rgba(217,185,138,.6); color: var(--gold); border-radius: 999px; padding: .35rem 1rem; font-size: .9rem; }
+.dlg { padding-top: 3rem; padding-bottom: 3rem; }
+.dlg section { margin-bottom: 3rem; }
+.dlg h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--night); margin: 0 0 1.2rem; padding-bottom: .5rem; background: var(--gold-grad) no-repeat; background-size: 56px 2px; background-position: left bottom; }
+html[lang="ar"] .dlg h2 { text-transform: none; font-weight: 700; }
+html[dir="rtl"] .dlg h2 { background-position: right bottom; }
+.dlg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.dlg-card { position: relative; overflow: hidden; color: var(--cream); background: linear-gradient(165deg, #26322f 0%, var(--night) 55%); border: 1px solid rgba(217,185,138,.18); border-radius: var(--radius); padding: 1.4rem; }
+.dlg-card::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gold-grad); }
+.dlg-n { font-family: "Anton", sans-serif; color: var(--gold); font-size: 1.6rem; opacity: .8; }
+.dlg-card h3 { margin: .3rem 0 .5rem; font-size: 1.1rem; }
+.dlg-card p { margin: 0; color: rgba(247,243,236,.8); font-size: .95rem; }
+.dlg-steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: .8rem; }
+.dlg-steps li { counter-increment: s; display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 1rem; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; }
+.dlg-steps li::before { content: counter(s); grid-row: span 2; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--night); color: var(--gold); font-weight: 700; }
+.dlg-steps strong { color: var(--night); }
+.dlg-steps span { color: var(--muted); }
+.dlg-prs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.dlg-pr { border-inline-start: 3px solid var(--gold); padding: .2rem 1rem; }
+.dlg-pr h3 { margin: 0 0 .3rem; font-size: 1.05rem; color: var(--night); }
+.dlg-pr p { margin: 0; color: var(--muted); }
+.dlg-cta { background: linear-gradient(160deg, #2b3634, var(--night)); color: var(--cream); border-radius: var(--radius); padding: 2rem; border: 1px solid rgba(217,185,138,.35); }
+.dlg-cta h2 { color: var(--cream); }
+.dlg-cta p { color: rgba(247,243,236,.85); max-width: 640px; }
+.dlg-btns { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
+.dlg-btns .btn:not(.long) { color: var(--gold); }
