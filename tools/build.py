@@ -117,7 +117,7 @@ def case_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])} | CCG Case Studies">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=11">
+<link rel="stylesheet" href="../../assets/style.css?v=12">
 </head>
 <body class="brief">
 {cover(c, "Brief", "موجز")}
@@ -216,7 +216,7 @@ def long_page(c):
 <meta name="citation_keywords" content="{e(c['keywords'])}">
 <meta property="og:title" content="{e(c['title'])}: Case Study | CCG">
 <meta property="og:description" content="{e(c['summary'])}">
-<link rel="stylesheet" href="../../assets/style.css?v=11">
+<link rel="stylesheet" href="../../assets/style.css?v=12">
 </head>
 <body class="long">
 {cover(c, "Case Study", "دراسة حالة", mins)}
@@ -273,7 +273,7 @@ def index_page():
 <meta name="description" content="CCG Case Studies: real institutions, reforms and decisions, unpacked as short case studies by the Cataleya Council for Governance.">
 <meta property="og:title" content="CCG Case Studies">
 <meta property="og:description" content="Real cases. Real lessons. Case studies on governance, economics, geopolitics, history, law and ideas.">
-<link rel="stylesheet" href="assets/style.css?v=11">
+<link rel="stylesheet" href="assets/style.css?v=12">
 </head>
 <body>
 {topbar('', 'index.html')}
@@ -287,7 +287,7 @@ def index_page():
 </div></section>
 <dialog class="guide" id="guide" aria-labelledby="guide-title">
   <div class="guide-head"><h2 id="guide-title">Navigation guide</h2><button class="guide-close" id="guide-close" type="button" aria-label="Close">&times;</button></div>
-  <video id="guide-video" controls muted playsinline preload="none" poster="assets/guide-en.jpg"></video>
+  <video id="guide-video" controls playsinline preload="none" poster="assets/guide-en.jpg?v=2"></video>
   <ol class="guide-steps" id="guide-steps"></ol>
 </dialog>
 <main class="wrap">
@@ -302,7 +302,7 @@ def index_page():
 </main>
 {footer('', True)}
 <script>window.CCG_DATA = {js};</script>
-<script src="assets/app.js?v=11"></script>
+<script src="assets/app.js?v=12"></script>
 </body>
 </html>
 """
