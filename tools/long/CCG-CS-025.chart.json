@@ -1,0 +1,13 @@
+{
+ "title_en": "Top five remittance receivers, 2024 (estimates)",
+ "title_ar": "أكبر خمسة متلقّين للتحويلات، 2024 (تقديرات)",
+ "unit_en": "(US$ billion)",
+ "unit_ar": "(مليار دولار)",
+ "source_en": "Source: World Bank (2024), <a href=\"https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar\">In 2024, remittance flows to low- and middle-income countries are expected to reach $685 billion</a>.",
+ "source_ar": "المصدر: البنك الدولي (2024)، <a href=\"https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar\">تدفّقات التحويلات إلى البلدان منخفضة ومتوسطة الدخل تبلغ 685 مليار دولار في 2024</a>.",
+ "data": [["India", 129], ["Mexico", 68], ["China", 48], ["Philippines", 40], ["Pakistan", 33]],
+ "label_en": ["India", "Mexico", "China", "Philippines", "Pakistan"],
+ "label_ar": ["الهند", "المكسيك", "الصين", "الفلبين", "باكستان"],
+ "label_width": 120,
+ "highlight": 0
+}
