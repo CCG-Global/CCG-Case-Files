@@ -1,0 +1,13 @@
+{
+ "title_en": "Largest Marshall Plan recipients, 1948 to 1952",
+ "title_ar": "أكبر المستفيدين من خطة مارشال، 1948 إلى 1952",
+ "unit_en": "(US$ billion, current dollars)",
+ "unit_ar": "(مليار دولار بأسعار ذلك الوقت)",
+ "source_en": "Source: Congressional Research Service (2018), <a href=\"https://www.congress.gov/crs_external_products/R/PDF/R45079/R45079.3.pdf\">The Marshall Plan: Design, Accomplishments, and Significance</a>.",
+ "source_ar": "المصدر: خدمة أبحاث الكونغرس (2018)، <a href=\"https://www.congress.gov/crs_external_products/R/PDF/R45079/R45079.3.pdf\">خطة مارشال: التصميم والإنجازات والأهمية</a>.",
+ "data": [["United Kingdom", 3.2], ["France", 2.7], ["Italy", 1.5], ["West Germany", 1.4], ["Netherlands", 1.1]],
+ "label_en": ["United Kingdom", "France", "Italy", "West Germany", "Netherlands"],
+ "label_ar": ["المملكة المتحدة", "فرنسا", "إيطاليا", "ألمانيا الغربية", "هولندا"],
+ "label_width": 130,
+ "highlight": 0
+}
